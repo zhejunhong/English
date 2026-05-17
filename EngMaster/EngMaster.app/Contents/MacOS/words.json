@@ -1,0 +1,5829 @@
+[
+  {
+    "word": "negotiate",
+    "phonetic": "/nɪˈɡoʊʃieɪt/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "谈判",
+      "协商",
+      "磋商"
+    ],
+    "example": "We need to negotiate the terms of the contract.",
+    "exampleTranslation": "我们需要谈判合同条款。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "neg(否定) + oti(听起来像\\\"奥迪\\\") + ate(吃) → 否定奥迪的吃法 → 要谈判新的合作方式",
+    "synonyms": [
+      "discuss",
+      "bargain",
+      "mediate"
+    ]
+  },
+  {
+    "word": "revenue",
+    "phonetic": "/ˈrevənjuː/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "收入",
+      "收益",
+      "税收"
+    ],
+    "example": "The company's revenue increased by 15% this quarter.",
+    "exampleTranslation": "公司本季度收入增长了15%。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "re(再次) + venue(场所) → 再次来到场所赚钱 → 收入",
+    "synonyms": [
+      "income",
+      "earnings",
+      "profit"
+    ]
+  },
+  {
+    "word": "acquisition",
+    "phonetic": "/ˌækwɪˈzɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "收购",
+      "获得",
+      "习得"
+    ],
+    "example": "The acquisition of the startup cost us $5 million.",
+    "exampleTranslation": "收购这家初创公司花费了我们500万美元。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "ac(加强) + quis(寻找) + ition → 不断寻找并获取 → 收购",
+    "synonyms": [
+      "purchase",
+      "takeover",
+      "procurement"
+    ]
+  },
+  {
+    "word": "stakeholder",
+    "phonetic": "/ˈsteɪkˌhoʊldər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "利益相关者",
+      "股东"
+    ],
+    "example": "All stakeholders must attend the annual meeting.",
+    "exampleTranslation": "所有利益相关者必须参加年会。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "stake(赌注/利益) + holder(持有者) → 持有利益的人 → 利益相关者",
+    "synonyms": [
+      "shareholder",
+      "investor",
+      "partner"
+    ]
+  },
+  {
+    "word": "merger",
+    "phonetic": "/ˈmɜːrdʒər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "合并",
+      "兼并"
+    ],
+    "example": "The merger between the two banks was completed last month.",
+    "exampleTranslation": "两家银行的合并于上个月完成。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "merge(合并) + r → 合并的行为 → 合并",
+    "synonyms": [
+      "consolidation",
+      "amalgamation",
+      "integration"
+    ]
+  },
+  {
+    "word": "compliance",
+    "phonetic": "/kəmˈplaɪəns/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "合规",
+      "遵守",
+      "顺从"
+    ],
+    "example": "The company must ensure compliance with all regulations.",
+    "exampleTranslation": "公司必须确保遵守所有法规。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "com(共同) + pli(充满) + ance → 共同充满规则 → 合规",
+    "synonyms": [
+      "conformity",
+      "adherence",
+      "obedience"
+    ]
+  },
+  {
+    "word": "dividend",
+    "phonetic": "/ˈdɪvɪdend/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "股息",
+      "红利",
+      "分红"
+    ],
+    "example": "Shareholders will receive a dividend of $2 per share.",
+    "exampleTranslation": "股东将获得每股2美元的股息。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "divid(分开/除法) + end → 分开的钱 → 分红",
+    "synonyms": [
+      "distribution",
+      "profit-share",
+      "payout"
+    ]
+  },
+  {
+    "word": "liability",
+    "phonetic": "/ˌlaɪəˈbɪləti/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "负债",
+      "责任",
+      "义务"
+    ],
+    "example": "The company has a liability of $1 million in outstanding loans.",
+    "exampleTranslation": "公司有100万美元的未偿贷款负债。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "liab(捆绑) + ility → 被捆绑的东西 → 负债/责任",
+    "synonyms": [
+      "debt",
+      "obligation",
+      "responsibility"
+    ]
+  },
+  {
+    "word": "procurement",
+    "phonetic": "/prəˈkjʊrmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "采购",
+      "购买"
+    ],
+    "example": "The procurement department is looking for new suppliers.",
+    "exampleTranslation": "采购部门正在寻找新的供应商。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "pro(向前) + cure(关心) + ment → 向前关心获取 → 采购",
+    "synonyms": [
+      "purchasing",
+      "acquisition",
+      "sourcing"
+    ]
+  },
+  {
+    "word": "bankruptcy",
+    "phonetic": "/ˈbæŋkrʌptsi/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "破产",
+      "倒闭"
+    ],
+    "example": "The company filed for bankruptcy after years of losses.",
+    "exampleTranslation": "公司在多年亏损后申请了破产。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "bank(银行) + rupt(打破) + cy → 银行的关系打破了 → 破产",
+    "synonyms": [
+      "insolvency",
+      "failure",
+      "collapse"
+    ]
+  },
+  {
+    "word": "profit",
+    "phonetic": "/ˈprɑːfɪt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "利润",
+      "盈利"
+    ],
+    "example": "Our profit margin this year exceeded expectations.",
+    "exampleTranslation": "我们今年的利润率超出了预期。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "pro(向前) + fit(做) → 做出向前的钱 → 利润",
+    "synonyms": [
+      "gain",
+      "earnings",
+      "return"
+    ]
+  },
+  {
+    "word": "investment",
+    "phonetic": "/ɪnˈvestmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "投资",
+      "投入"
+    ],
+    "example": "The investment in technology paid off handsomely.",
+    "exampleTranslation": "对技术的投资获得了丰厚回报。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "in(进入) + vest(穿) + ment → 把钱穿进去 → 投资",
+    "synonyms": [
+      "funding",
+      "capital",
+      "venture"
+    ]
+  },
+  {
+    "word": "budget",
+    "phonetic": "/ˈbʌdʒɪt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "预算"
+    ],
+    "example": "We need to stay within our budget for this project.",
+    "exampleTranslation": "我们需要在这个项目中控制在预算内。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "bud(芽) + get(得到) → 刚发芽就想得到的钱 → 预算",
+    "synonyms": [
+      "allocation",
+      "plan",
+      "fund"
+    ]
+  },
+  {
+    "word": "invoice",
+    "phonetic": "/ˈɪnvɔɪs/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "发票",
+      "账单"
+    ],
+    "example": "Please send the invoice to the accounting department.",
+    "exampleTranslation": "请把发票发给会计部门。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "in(进入) + voice(声音) → 进入的声音 → 催款通知 → 发票",
+    "synonyms": [
+      "bill",
+      "statement",
+      "receipt"
+    ]
+  },
+  {
+    "word": "contract",
+    "phonetic": "/ˈkɑːntrækt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "合同",
+      "合约"
+    ],
+    "example": "Both parties signed the contract yesterday.",
+    "exampleTranslation": "双方昨天签署了合同。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "con(共同) + tract(拉) → 共同拉拢 → 合同",
+    "synonyms": [
+      "agreement",
+      "deal",
+      "treaty"
+    ]
+  },
+  {
+    "word": "equity",
+    "phonetic": "/ˈekwəti/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "股权",
+      "公平"
+    ],
+    "example": "She holds a 20% equity stake in the company.",
+    "exampleTranslation": "她持有公司20%的股权。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "equ(平等) + ity → 平等的状态 → 股权/公平",
+    "synonyms": [
+      "ownership",
+      "stake",
+      "fairness"
+    ]
+  },
+  {
+    "word": "asset",
+    "phonetic": "/ˈæset/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "资产",
+      "财产"
+    ],
+    "example": "Real estate is one of our major assets.",
+    "exampleTranslation": "房地产是我们的主要资产之一。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "as(到) + set(放置) → 放在那里的东西 → 资产",
+    "synonyms": [
+      "property",
+      "resource",
+      "wealth"
+    ]
+  },
+  {
+    "word": "audit",
+    "phonetic": "/ˈɔːdɪt/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "审计",
+      "查账"
+    ],
+    "example": "The annual audit will begin next month.",
+    "exampleTranslation": "年度审计将于下月开始。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "audi(听) + t → 听查 → 审计",
+    "synonyms": [
+      "inspection",
+      "review",
+      "examination"
+    ]
+  },
+  {
+    "word": "portfolio",
+    "phonetic": "/pɔːrtˈfoʊlioʊ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "投资组合",
+      "作品集"
+    ],
+    "example": "Diversify your portfolio to reduce risk.",
+    "exampleTranslation": "分散投资组合以降低风险。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "port(携带) + folio(纸张) → 携带纸张的文件夹 → 作品集/投资组合",
+    "synonyms": [
+      "collection",
+      "holdings",
+      "investments"
+    ]
+  },
+  {
+    "word": "inflation",
+    "phonetic": "/ɪnˈfleɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "通货膨胀"
+    ],
+    "example": "The inflation rate has reached 3% this year.",
+    "exampleTranslation": "今年的通货膨胀率已达到3%。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "in(向内) + flat(吹) + ion → 向里吹气膨胀 → 通货膨胀",
+    "synonyms": [
+      "price rise",
+      "devaluation",
+      "escalation"
+    ]
+  },
+  {
+    "word": "tax",
+    "phonetic": "/tæks/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "税",
+      "税款"
+    ],
+    "example": "Income tax is due by April 15th.",
+    "exampleTranslation": "所得税须在4月15日前缴纳。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "tax(谐音\\\"太克斯\\\") → 太克斯 = 税",
+    "synonyms": [
+      "levy",
+      "duty",
+      "tariff"
+    ]
+  },
+  {
+    "word": "interest",
+    "phonetic": "/ˈɪntərɪst/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "利息",
+      "兴趣",
+      "利益"
+    ],
+    "example": "The bank offers a 2% interest rate on savings.",
+    "exampleTranslation": "银行提供2%的储蓄利率。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "inter(之间) + est → 中间的增益 → 利息",
+    "synonyms": [
+      "rate",
+      "charge",
+      "return"
+    ]
+  },
+  {
+    "word": "loan",
+    "phonetic": "/loʊn/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "贷款",
+      "借款"
+    ],
+    "example": "We took out a loan to expand the business.",
+    "exampleTranslation": "我们贷款来扩大业务。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "loan(谐音\\\"ローン\\\") → 借款",
+    "synonyms": [
+      "credit",
+      "mortgage",
+      "advance"
+    ]
+  },
+  {
+    "word": "market",
+    "phonetic": "/ˈmɑːrkɪt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "市场",
+      "集市"
+    ],
+    "example": "The stock market has been volatile recently.",
+    "exampleTranslation": "最近股市波动很大。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "mark(标记) + et(小) → 做标记的小地方 → 市场",
+    "synonyms": [
+      "exchange",
+      "bazaar",
+      "trade"
+    ]
+  },
+  {
+    "word": "strategy",
+    "phonetic": "/ˈstrætədʒi/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "策略",
+      "战略"
+    ],
+    "example": "We need a new marketing strategy for next quarter.",
+    "exampleTranslation": "我们需要为下季度制定新的营销策略。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "strat(军队) + egy → 军队的部署 → 策略",
+    "synonyms": [
+      "plan",
+      "approach",
+      "tactic"
+    ]
+  },
+  {
+    "word": "brand",
+    "phonetic": "/brænd/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "品牌",
+      "商标"
+    ],
+    "example": "Our brand is recognized worldwide.",
+    "exampleTranslation": "我们的品牌在全球享有知名度。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "brand(烙印) → 烙在人心里的印记 → 品牌",
+    "synonyms": [
+      "label",
+      "trademark",
+      "identity"
+    ]
+  },
+  {
+    "word": "customer",
+    "phonetic": "/ˈkʌstəmər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "顾客",
+      "客户"
+    ],
+    "example": "Customer satisfaction is our top priority.",
+    "exampleTranslation": "客户满意度是我们的首要任务。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "custom(习惯) + er → 习惯性来买东西的人 → 顾客",
+    "synonyms": [
+      "client",
+      "consumer",
+      "buyer"
+    ]
+  },
+  {
+    "word": "supply",
+    "phonetic": "/səˈplaɪ/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "供应",
+      "供给"
+    ],
+    "example": "The supply chain has been disrupted by the pandemic.",
+    "exampleTranslation": "供应链已被疫情打乱。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "sup(下面) + ply(折叠) → 从下面往上供应 → 供应",
+    "synonyms": [
+      "provide",
+      "deliver",
+      "source"
+    ]
+  },
+  {
+    "word": "demand",
+    "phonetic": "/dɪˈmænd/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "需求",
+      "要求"
+    ],
+    "example": "The demand for electric vehicles is growing rapidly.",
+    "exampleTranslation": "电动汽车的需求正在快速增长。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "de(完全) + mand(命令) → 完全命令式地要 → 需求",
+    "synonyms": [
+      "request",
+      "require",
+      "need"
+    ]
+  },
+  {
+    "word": "export",
+    "phonetic": "/ɪkˈspɔːrt/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "出口",
+      "输出"
+    ],
+    "example": "Japan exports many electronic products to China.",
+    "exampleTranslation": "日本向中国出口许多电子产品。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "ex(向外) + port(港口) → 从港口运出去 → 出口",
+    "synonyms": [
+      "ship",
+      "send abroad",
+      "trade"
+    ]
+  },
+  {
+    "word": "import",
+    "phonetic": "/ɪmˈpɔːrt/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "进口",
+      "输入"
+    ],
+    "example": "We import raw materials from Southeast Asia.",
+    "exampleTranslation": "我们从东南亚进口原材料。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "im(向内) + port(港口) → 从港口运进来 → 进口",
+    "synonyms": [
+      "bring in",
+      "purchase abroad",
+      "input"
+    ]
+  },
+  {
+    "word": "exchange",
+    "phonetic": "/ɪksˈtʃeɪndʒ/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "交换",
+      "兑换",
+      "交易所"
+    ],
+    "example": "The exchange rate between dollars and yen is 150.",
+    "exampleTranslation": "美元对日元的汇率是150。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "ex(出去) + change(改变) → 出去改变 → 交换",
+    "synonyms": [
+      "trade",
+      "swap",
+      "switch"
+    ]
+  },
+  {
+    "word": "commission",
+    "phonetic": "/kəˈmɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "佣金",
+      "回扣"
+    ],
+    "example": "The salesperson earns a 5% commission on each sale.",
+    "exampleTranslation": "销售人员每笔销售赚取5%的佣金。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "com(共同) + mission(任务) → 共同完成任务后拿的钱 → 佣金",
+    "synonyms": [
+      "fee",
+      "percentage",
+      "bonus"
+    ]
+  },
+  {
+    "word": "discount",
+    "phonetic": "/ˈdɪskaʊnt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "折扣",
+      "优惠"
+    ],
+    "example": "We offer a 20% discount for bulk purchases.",
+    "exampleTranslation": "批量购买我们提供八折优惠。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "dis(去掉) + count(计算) → 去掉一部分计算 → 折扣",
+    "synonyms": [
+      "reduction",
+      "sale",
+      "rebate"
+    ]
+  },
+  {
+    "word": "warranty",
+    "phonetic": "/ˈwɔːrənti/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "保修",
+      "保证"
+    ],
+    "example": "The product comes with a two-year warranty.",
+    "exampleTranslation": "该产品附带两年保修。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "warrant(保证) + y → 保证的状态 → 保修",
+    "synonyms": [
+      "guarantee",
+      "assurance",
+      "coverage"
+    ]
+  },
+  {
+    "word": "franchise",
+    "phonetic": "/ˈfræntʃaɪz/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "特许经营权",
+      "加盟店"
+    ],
+    "example": "He bought a McDonald's franchise.",
+    "exampleTranslation": "他买了一家麦当劳的特许经营权。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "franc(自由) + hise → 自由经营的权利 → 特许经营",
+    "synonyms": [
+      "license",
+      "dealer",
+      "affiliate"
+    ]
+  },
+  {
+    "word": "startup",
+    "phonetic": "/ˈstɑːrtʌp/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "初创公司",
+      "创业"
+    ],
+    "example": "The startup raised $10 million in seed funding.",
+    "exampleTranslation": "这家初创公司获得了1000万美元的种子轮融资。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "start(开始) + up(起来) → 刚起来的公司 → 初创公司",
+    "synonyms": [
+      "venture",
+      "new business",
+      "enterprise"
+    ]
+  },
+  {
+    "word": "corporation",
+    "phonetic": "/ˌkɔːrpəˈreɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "公司",
+      "法人"
+    ],
+    "example": "The corporation operates in 30 countries.",
+    "exampleTranslation": "该公司在30个国家开展业务。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "corpo(身体) + ration → 一个法律实体 → 法人/公司",
+    "synonyms": [
+      "company",
+      "firm",
+      "enterprise"
+    ]
+  },
+  {
+    "word": "partnership",
+    "phonetic": "/ˈpɑːrtnərʃɪp/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "合伙",
+      "伙伴关系"
+    ],
+    "example": "They formed a partnership to develop the new product.",
+    "exampleTranslation": "他们建立了合作关系来开发新产品。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "partner(伙伴) + ship(船/状态) → 在同一条船上的伙伴 → 合伙",
+    "synonyms": [
+      "alliance",
+      "collaboration",
+      "joint venture"
+    ]
+  },
+  {
+    "word": "monopoly",
+    "phonetic": "/məˈnɑːpəli/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "垄断",
+      "独占"
+    ],
+    "example": "The company has a monopoly on the smartphone market.",
+    "exampleTranslation": "该公司在智能手机市场处于垄断地位。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "mono(单一) + poly(卖) → 只有一个人在卖 → 垄断",
+    "synonyms": [
+      "exclusive control",
+      "domination",
+      "trust"
+    ]
+  },
+  {
+    "word": "auction",
+    "phonetic": "/ˈɔːkʃən/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "拍卖",
+      "竞卖"
+    ],
+    "example": "The painting was sold at auction for $2 million.",
+    "exampleTranslation": "这幅画在拍卖会上以200万美元成交。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "auc(增加) + tion → 价格不断增加 → 拍卖",
+    "synonyms": [
+      "bid",
+      "sale",
+      "bidding"
+    ]
+  },
+  {
+    "word": "insurance",
+    "phonetic": "/ɪnˈʃʊrəns/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "保险"
+    ],
+    "example": "Health insurance covers most medical expenses.",
+    "exampleTranslation": "健康保险涵盖大部分医疗费用。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "in(里面) + sure(确定) + ance → 里面确定有保证 → 保险",
+    "synonyms": [
+      "coverage",
+      "protection",
+      "policy"
+    ]
+  },
+  {
+    "word": "mortgage",
+    "phonetic": "/ˈmɔːrɡɪdʒ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "抵押贷款",
+      "房贷"
+    ],
+    "example": "They took out a 30-year mortgage to buy the house.",
+    "exampleTranslation": "他们办理了30年房贷来买房。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "mort(死) + gage(抵押) → 到死才还清的抵押 → 房贷",
+    "synonyms": [
+      "home loan",
+      "debt",
+      "lien"
+    ]
+  },
+  {
+    "word": "bond",
+    "phonetic": "/bɑːnd/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "债券",
+      "纽带"
+    ],
+    "example": "Government bonds are considered low-risk investments.",
+    "exampleTranslation": "政府债券被认为是低风险投资。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "bond(绑定) → 绑定资金的承诺 → 债券",
+    "synonyms": [
+      "security",
+      "treasury",
+      "note"
+    ]
+  },
+  {
+    "word": "stock",
+    "phonetic": "/stɑːk/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "股票",
+      "库存"
+    ],
+    "example": "The stock price rose 10% after the earnings report.",
+    "exampleTranslation": "财报发布后股价上涨了10%。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "stock(储存) → 存起来的股份 → 股票",
+    "synonyms": [
+      "share",
+      "equity",
+      "inventory"
+    ]
+  },
+  {
+    "word": "capital",
+    "phonetic": "/ˈkæpɪtəl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "资本",
+      "资金",
+      "首都"
+    ],
+    "example": "The company needs more capital to expand operations.",
+    "exampleTranslation": "公司需要更多资本来扩大业务。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "cap(头) + ital → 头等重要的一笔钱 → 资本",
+    "synonyms": [
+      "funds",
+      "investment",
+      "assets"
+    ]
+  },
+  {
+    "word": "recession",
+    "phonetic": "/rɪˈseʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "经济衰退",
+      "萧条"
+    ],
+    "example": "Many businesses struggled during the recession.",
+    "exampleTranslation": "许多企业在经济衰退期间举步维艰。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "re(向后) + cess(走) + ion → 往回走 → 衰退",
+    "synonyms": [
+      "downturn",
+      "depression",
+      "slump"
+    ]
+  },
+  {
+    "word": "growth",
+    "phonetic": "/ɡroʊθ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "增长",
+      "成长"
+    ],
+    "example": "The company experienced rapid growth last year.",
+    "exampleTranslation": "公司去年经历了快速增长。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "grow(生长) + th → 生长的状态 → 增长",
+    "synonyms": [
+      "expansion",
+      "increase",
+      "development"
+    ]
+  },
+  {
+    "word": "forecast",
+    "phonetic": "/ˈfɔːrkæst/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "预测",
+      "预报"
+    ],
+    "example": "The sales forecast for next quarter looks optimistic.",
+    "exampleTranslation": "下季度的销售预测看起来很乐观。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "fore(前面) + cast(投) → 提前投出的 → 预测",
+    "synonyms": [
+      "prediction",
+      "projection",
+      "estimate"
+    ]
+  },
+  {
+    "word": "margin",
+    "phonetic": "/ˈmɑːrdʒɪn/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "利润率",
+      "边缘"
+    ],
+    "example": "The profit margin has decreased due to rising costs.",
+    "exampleTranslation": "由于成本上升，利润率有所下降。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "marg(边界) + in → 在边界上的空间 → 利润空间",
+    "synonyms": [
+      "ratio",
+      "percentage",
+      "edge"
+    ]
+  },
+  {
+    "word": "cash",
+    "phonetic": "/kæʃ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "现金"
+    ],
+    "example": "We prefer to pay in cash for small purchases.",
+    "exampleTranslation": "我们更喜欢用现金支付小额购买。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "cash(谐音\\\"开事\\\") → 开始事情需要现金",
+    "synonyms": [
+      "money",
+      "currency",
+      "notes"
+    ]
+  },
+  {
+    "word": "expense",
+    "phonetic": "/ɪkˈspens/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "费用",
+      "开支"
+    ],
+    "example": "Travel expenses will be reimbursed by the company.",
+    "exampleTranslation": "差旅费将由公司报销。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "ex(出去) + pense(花费) → 花出去的钱 → 费用",
+    "synonyms": [
+      "cost",
+      "spending",
+      "outlay"
+    ]
+  },
+  {
+    "word": "salary",
+    "phonetic": "/ˈsæləri/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "薪水",
+      "工资"
+    ],
+    "example": "She negotiated a higher salary before accepting the offer.",
+    "exampleTranslation": "她在接受offer前谈了更高的薪水。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "sal(盐) + ary → 古罗马用盐发工资 → 薪水",
+    "synonyms": [
+      "wage",
+      "pay",
+      "compensation"
+    ]
+  },
+  {
+    "word": "income",
+    "phonetic": "/ˈɪnkʌm/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "收入",
+      "所得"
+    ],
+    "example": "His annual income exceeds $100,000.",
+    "exampleTranslation": "他的年收入超过10万美元。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "in(进入) + come(来) → 进来的钱 → 收入",
+    "synonyms": [
+      "earnings",
+      "revenue",
+      "wage"
+    ]
+  },
+  {
+    "word": "deficit",
+    "phonetic": "/ˈdefɪsɪt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "赤字",
+      "亏损"
+    ],
+    "example": "The company reported a deficit of $5 million this year.",
+    "exampleTranslation": "公司今年报告了500万美元的赤字。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "de(减少) + fic(做) + it → 做得少 → 赤字",
+    "synonyms": [
+      "shortfall",
+      "loss",
+      "debt"
+    ]
+  },
+  {
+    "word": "surplus",
+    "phonetic": "/ˈsɜːrplʌs/",
+    "partOfSpeech": "名词/形容词",
+    "meanings": [
+      "盈余",
+      "过剩"
+    ],
+    "example": "The country has a trade surplus of $50 billion.",
+    "exampleTranslation": "该国有500亿美元的贸易顺差。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "sur(超过) + plus(加) → 额外加的 → 盈余",
+    "synonyms": [
+      "excess",
+      "extra",
+      "overage"
+    ]
+  },
+  {
+    "word": "tariff",
+    "phonetic": "/ˈtærɪf/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "关税",
+      "费率"
+    ],
+    "example": "The new tariff on imported goods has raised prices.",
+    "exampleTranslation": "对进口商品征收的新关税已推高物价。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "tar(焦油) + iff → 黏着不放的费 → 关税",
+    "synonyms": [
+      "duty",
+      "tax",
+      "levy"
+    ]
+  },
+  {
+    "word": "subsidiary",
+    "phonetic": "/səbˈsɪdieri/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "子公司",
+      "附属机构"
+    ],
+    "example": "The company operates through 15 subsidiaries worldwide.",
+    "exampleTranslation": "该公司通过全球15家子公司运营。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "sub(下面) + sidi(坐) + ary → 坐在下面的 → 子公司",
+    "synonyms": [
+      "branch",
+      "affiliate",
+      "division"
+    ]
+  },
+  {
+    "word": "consultant",
+    "phonetic": "/kənˈsʌltənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "顾问",
+      "咨询师"
+    ],
+    "example": "We hired a consultant to improve our operations.",
+    "exampleTranslation": "我们聘请了一位顾问来改善运营。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "con(共同) + sult(召集) + ant → 被召集来商量的人 → 顾问",
+    "synonyms": [
+      "advisor",
+      "expert",
+      "counselor"
+    ]
+  },
+  {
+    "word": "negotiation",
+    "phonetic": "/nɪˌɡoʊʃiˈeɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "谈判",
+      "协商"
+    ],
+    "example": "The negotiation lasted for three days.",
+    "exampleTranslation": "谈判持续了三天。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "negotiate(谈判) + ion → 谈判的行为 → 谈判",
+    "synonyms": [
+      "discussion",
+      "bargaining",
+      "dialogue"
+    ]
+  },
+  {
+    "word": "agreement",
+    "phonetic": "/əˈɡriːmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "协议",
+      "同意"
+    ],
+    "example": "We reached an agreement on the price.",
+    "exampleTranslation": "我们就价格达成了协议。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "agree(同意) + ment → 同意的状态 → 协议",
+    "synonyms": [
+      "deal",
+      "accord",
+      "contract"
+    ]
+  },
+  {
+    "word": "deadline",
+    "phonetic": "/ˈdedlaɪn/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "截止日期",
+      "最后期限"
+    ],
+    "example": "The deadline for the report is Friday.",
+    "exampleTranslation": "报告截止日期是周五。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "dead(死) + line(线) → 死线 → 截止日期",
+    "synonyms": [
+      "due date",
+      "time limit",
+      "cutoff"
+    ]
+  },
+  {
+    "word": "benchmark",
+    "phonetic": "/ˈbentʃmɑːrk/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "基准",
+      "标杆"
+    ],
+    "example": "This product is the benchmark for quality in the industry.",
+    "exampleTranslation": "该产品是行业内的质量标杆。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "bench(长凳) + mark(标记) → 测量用的标记 → 基准",
+    "synonyms": [
+      "standard",
+      "reference",
+      "yardstick"
+    ]
+  },
+  {
+    "word": "quota",
+    "phonetic": "/ˈkwoʊtə/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "配额",
+      "定额",
+      "指标"
+    ],
+    "example": "The sales team exceeded their quarterly quota.",
+    "exampleTranslation": "销售团队超过了季度指标。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "quot(数量) + a → 规定的数量 → 配额",
+    "synonyms": [
+      "target",
+      "allotment",
+      "limit"
+    ]
+  },
+  {
+    "word": "proposal",
+    "phonetic": "/prəˈpoʊzəl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "提案",
+      "建议书"
+    ],
+    "example": "We submitted a proposal for the new marketing strategy.",
+    "exampleTranslation": "我们为新营销策略提交了提案。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "pro(向前) + pos(放置) + al → 向前提出的方案 → 提案",
+    "synonyms": [
+      "plan",
+      "pitch",
+      "suggestion"
+    ]
+  },
+  {
+    "word": "inventory",
+    "phonetic": "/ˈɪnvəntɔːri/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "库存",
+      "清单"
+    ],
+    "example": "We need to check the inventory before placing new orders.",
+    "exampleTranslation": "下新订单前我们需要检查库存。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "in(里面) + vent(来) + ory → 里面进来的东西 → 库存",
+    "synonyms": [
+      "stock",
+      "supply",
+      "catalog"
+    ]
+  },
+  {
+    "word": "logistics",
+    "phonetic": "/ləˈdʒɪstɪks/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "物流",
+      "后勤"
+    ],
+    "example": "The logistics of delivering goods is complex.",
+    "exampleTranslation": "货物运输的物流非常复杂。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "logi(逻辑) + stics → 逻辑性很强的调度 → 物流",
+    "synonyms": [
+      "shipping",
+      "transport",
+      "supply chain"
+    ]
+  },
+  {
+    "word": "warehouse",
+    "phonetic": "/ˈwɛrhaʊs/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "仓库",
+      "仓储"
+    ],
+    "example": "The company built a new warehouse outside the city.",
+    "exampleTranslation": "公司在城外建了一个新仓库。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "ware(货物) + house(房子) → 放货物的房子 → 仓库",
+    "synonyms": [
+      "storage",
+      "depot",
+      "storehouse"
+    ]
+  },
+  {
+    "word": "shipment",
+    "phonetic": "/ˈʃɪpmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "货物",
+      "装运"
+    ],
+    "example": "The shipment will arrive next week.",
+    "exampleTranslation": "货物将于下周到达。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "ship(船/运) + ment → 运输的行为或货物本身",
+    "synonyms": [
+      "delivery",
+      "cargo",
+      "freight"
+    ]
+  },
+  {
+    "word": "retail",
+    "phonetic": "/ˈriːteɪl/",
+    "partOfSpeech": "名词/形容词",
+    "meanings": [
+      "零售",
+      "零售的"
+    ],
+    "example": "The retail industry has been affected by e-commerce.",
+    "exampleTranslation": "零售业已受到电商的影响。",
+    "category": "business",
+    "difficulty": 1,
+    "memoryTips": "re(再次) + tail(切) → 切成小块再卖 → 零售",
+    "synonyms": [
+      "sale",
+      "consumer",
+      "store"
+    ]
+  },
+  {
+    "word": "wholesale",
+    "phonetic": "/ˈhoʊlseɪl/",
+    "partOfSpeech": "名词/形容词",
+    "meanings": [
+      "批发",
+      "批发的"
+    ],
+    "example": "We buy at wholesale prices and sell at retail.",
+    "exampleTranslation": "我们以批发价购买，以零售价出售。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "whole(整) + sale(卖) → 整批卖 → 批发",
+    "synonyms": [
+      "bulk",
+      "mass",
+      "trade"
+    ]
+  },
+  {
+    "word": "reputation",
+    "phonetic": "/ˌrepjuˈteɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "声誉",
+      "名誉"
+    ],
+    "example": "The company has a good reputation in the industry.",
+    "exampleTranslation": "该公司在业界享有良好声誉。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "re(再次) + put(想) + ation → 反复被人想起的好 → 声誉",
+    "synonyms": [
+      "fame",
+      "status",
+      "image"
+    ]
+  },
+  {
+    "word": "entrepreneur",
+    "phonetic": "/ˌɑːntrəprəˈnɜːr/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "企业家",
+      "创业者"
+    ],
+    "example": "She is a successful entrepreneur who built her company from scratch.",
+    "exampleTranslation": "她是一位成功的企业家，白手起家创办了公司。",
+    "category": "business",
+    "difficulty": 3,
+    "memoryTips": "entre(在...之间) + pren(拿) + eur → 在中间拿住机会的人 → 创业者",
+    "synonyms": [
+      "founder",
+      "businessman",
+      "innovator"
+    ]
+  },
+  {
+    "word": "competitor",
+    "phonetic": "/kəmˈpetɪtər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "竞争对手",
+      "竞争者"
+    ],
+    "example": "We need to understand our competitors' strategies.",
+    "exampleTranslation": "我们需要了解竞争对手的策略。",
+    "category": "business",
+    "difficulty": 2,
+    "memoryTips": "com(共同) + pet(追求) + itor → 共同追求同一目标的人 → 竞争对手",
+    "synonyms": [
+      "rival",
+      "opponent",
+      "contender"
+    ]
+  },
+  {
+    "word": "deadline",
+    "phonetic": "/ˈdedlaɪn/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "截止日期",
+      "最后期限"
+    ],
+    "example": "The deadline for the project is next Friday.",
+    "exampleTranslation": "项目的截止日期是下周五。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "dead(死) + line(线) → 死线 → 截止日期",
+    "synonyms": [
+      "due date",
+      "time limit",
+      "cutoff"
+    ]
+  },
+  {
+    "word": "agenda",
+    "phonetic": "/əˈdʒendə/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "议程",
+      "日程表",
+      "议题"
+    ],
+    "example": "Let's review the agenda before the meeting starts.",
+    "exampleTranslation": "会议开始前，我们先回顾一下议程。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "ag(做) + end + a → 要做的事情列表 → 议程",
+    "synonyms": [
+      "schedule",
+      "program",
+      "itinerary"
+    ]
+  },
+  {
+    "word": "collaborate",
+    "phonetic": "/kəˈlæbəreɪt/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "合作",
+      "协作"
+    ],
+    "example": "We need to collaborate with the marketing team on this campaign.",
+    "exampleTranslation": "我们需要在这个活动中与营销团队合作。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "col(共同) + labor(劳动) + ate → 共同劳动 → 合作",
+    "synonyms": [
+      "cooperate",
+      "work together",
+      "team up"
+    ]
+  },
+  {
+    "word": "delegate",
+    "phonetic": "/ˈdelɪɡeɪt/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "委派",
+      "授权",
+      "代表"
+    ],
+    "example": "I'll delegate this task to the junior developer.",
+    "exampleTranslation": "我会把这个任务委派给初级开发者。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "de(下) + leg(法律/送) + ate → 下面送出去 → 委派",
+    "synonyms": [
+      "assign",
+      "entrust",
+      "authorize"
+    ]
+  },
+  {
+    "word": "feedback",
+    "phonetic": "/ˈfiːdbæk/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "反馈",
+      "意见"
+    ],
+    "example": "Please provide feedback on the new design by Friday.",
+    "exampleTranslation": "请在周五前对新设计提供反馈意见。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "feed(喂养) + back(回来) → 喂回来的信息 → 反馈",
+    "synonyms": [
+      "response",
+      "comment",
+      "review"
+    ]
+  },
+  {
+    "word": "priority",
+    "phonetic": "/praɪˈɔːrəti/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "优先事项",
+      "优先级",
+      "优先权"
+    ],
+    "example": "Customer satisfaction is our top priority.",
+    "exampleTranslation": "客户满意度是我们的首要任务。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "prior(优先的) + ity → 优先的状态 → 优先事项",
+    "synonyms": [
+      "precedence",
+      "importance"
+    ]
+  },
+  {
+    "word": "brainstorm",
+    "phonetic": "/ˈbreɪnstɔːrm/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "头脑风暴",
+      "集思广益"
+    ],
+    "example": "Let's brainstorm some ideas for the new product launch.",
+    "exampleTranslation": "让我们为新产品发布集思广益。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "brain(大脑) + storm(风暴) → 大脑风暴 → 头脑风暴",
+    "synonyms": [
+      "ideate",
+      "think tank",
+      "workshop"
+    ]
+  },
+  {
+    "word": "workflow",
+    "phonetic": "/ˈwɜːrkfloʊ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "工作流程",
+      "业务流程"
+    ],
+    "example": "We need to optimize our workflow to increase productivity.",
+    "exampleTranslation": "我们需要优化工作流程以提高生产力。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "work(工作) + flow(流动) → 工作的流动 → 工作流程",
+    "synonyms": [
+      "process",
+      "procedure",
+      "pipeline"
+    ]
+  },
+  {
+    "word": "milestone",
+    "phonetic": "/ˈmaɪlstoʊn/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "里程碑",
+      "重要事件"
+    ],
+    "example": "Completing the prototype is a major milestone for the project.",
+    "exampleTranslation": "完成原型是项目的一个重要里程碑。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "mile(英里) + stone(石头) → 古罗马道路上的英里石 → 里程碑",
+    "synonyms": [
+      "breakthrough",
+      "achievement",
+      "landmark"
+    ]
+  },
+  {
+    "word": "onboarding",
+    "phonetic": "/ˈɔːnbɔːrdɪŋ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "入职培训",
+      "新员工适应"
+    ],
+    "example": "The onboarding process for new employees takes two weeks.",
+    "exampleTranslation": "新员工的入职流程需要两周。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "on(上) + board(板/船) + ing → 上船的过程 → 入职",
+    "synonyms": [
+      "orientation",
+      "induction",
+      "integration"
+    ]
+  },
+  {
+    "word": "meeting",
+    "phonetic": "/ˈmiːtɪŋ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "会议",
+      "聚会"
+    ],
+    "example": "We have a team meeting every Monday morning.",
+    "exampleTranslation": "我们每周一早上开团队会议。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "meet(见面) + ing → 见面的行为 → 会议",
+    "synonyms": [
+      "conference",
+      "session",
+      "gathering"
+    ]
+  },
+  {
+    "word": "presentation",
+    "phonetic": "/ˌpreznˈteɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "演示",
+      "展示",
+      "演讲"
+    ],
+    "example": "She gave an excellent presentation at the conference.",
+    "exampleTranslation": "她在会议上做了精彩的演示。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "present(呈现) + ation → 呈现给大家的行为 → 演示",
+    "synonyms": [
+      "speech",
+      "demonstration",
+      "pitch"
+    ]
+  },
+  {
+    "word": "schedule",
+    "phonetic": "/ˈskedʒuːl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "日程",
+      "计划表"
+    ],
+    "example": "My schedule is packed this week.",
+    "exampleTranslation": "我这周日程排得很满。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "sched(计划) + ule → 计划好的时间表 → 日程",
+    "synonyms": [
+      "timetable",
+      "agenda",
+      "plan"
+    ]
+  },
+  {
+    "word": "conference",
+    "phonetic": "/ˈkɑːnfərəns/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "会议",
+      "讨论会"
+    ],
+    "example": "The annual conference will be held in Tokyo.",
+    "exampleTranslation": "年度会议将在东京举行。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "con(共同) + fer(带来) + ence → 共同带来的讨论 → 会议",
+    "synonyms": [
+      "meeting",
+      "convention",
+      "summit"
+    ]
+  },
+  {
+    "word": "email",
+    "phonetic": "/ˈiːmeɪl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "电子邮件"
+    ],
+    "example": "I'll send you an email with the details.",
+    "exampleTranslation": "我会发邮件给你详细信息。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "e(电子) + mail(邮件) → 电子邮件",
+    "synonyms": [
+      "message",
+      "mail",
+      "correspondence"
+    ]
+  },
+  {
+    "word": "report",
+    "phonetic": "/rɪˈpɔːrt/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "报告",
+      "汇报"
+    ],
+    "example": "The quarterly report shows positive results.",
+    "exampleTranslation": "季度报告显示出积极的结果。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "re(再次) + port(携带) → 再次带来消息 → 报告",
+    "synonyms": [
+      "document",
+      "summary",
+      "analysis"
+    ]
+  },
+  {
+    "word": "document",
+    "phonetic": "/ˈdɑːkjumənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "文档",
+      "文件"
+    ],
+    "example": "Please review the document before the meeting.",
+    "exampleTranslation": "请在会议前审阅文档。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "doc(教) + ument → 教导人的东西 → 文档",
+    "synonyms": [
+      "file",
+      "paper",
+      "record"
+    ]
+  },
+  {
+    "word": "project",
+    "phonetic": "/ˈprɑːdʒekt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "项目",
+      "工程"
+    ],
+    "example": "The project is scheduled to finish by December.",
+    "exampleTranslation": "项目计划于12月完成。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "pro(向前) + ject(扔) → 向前投出去的东西 → 项目",
+    "synonyms": [
+      "task",
+      "assignment",
+      "initiative"
+    ]
+  },
+  {
+    "word": "task",
+    "phonetic": "/tæsk/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "任务",
+      "工作"
+    ],
+    "example": "I have three tasks to complete today.",
+    "exampleTranslation": "我今天有三项任务要完成。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "task(谐音\\\"太死磕\\\") → 让人死磕的事 → 任务",
+    "synonyms": [
+      "job",
+      "duty",
+      "assignment"
+    ]
+  },
+  {
+    "word": "manager",
+    "phonetic": "/ˈmænɪdʒər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "经理",
+      "管理者"
+    ],
+    "example": "The project manager oversees all aspects of the project.",
+    "exampleTranslation": "项目经理负责监督项目的各个方面。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "manage(管理) + er → 管理的人 → 经理",
+    "synonyms": [
+      "supervisor",
+      "director",
+      "boss"
+    ]
+  },
+  {
+    "word": "employee",
+    "phonetic": "/ɪmˈplɔɪiː/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "雇员",
+      "员工"
+    ],
+    "example": "The company has over 500 employees.",
+    "exampleTranslation": "公司有超过500名员工。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "em(进入) + ploy(使用) + ee(被) → 被使用的人 → 员工",
+    "synonyms": [
+      "worker",
+      "staff",
+      "personnel"
+    ]
+  },
+  {
+    "word": "employer",
+    "phonetic": "/ɪmˈplɔɪər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "雇主",
+      "老板"
+    ],
+    "example": "The employer offers competitive benefits.",
+    "exampleTranslation": "雇主提供有竞争力的福利。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "employ(雇佣) + er → 雇佣的人 → 雇主",
+    "synonyms": [
+      "boss",
+      "company",
+      "owner"
+    ]
+  },
+  {
+    "word": "colleague",
+    "phonetic": "/ˈkɑːliːɡ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "同事",
+      "同僚"
+    ],
+    "example": "My colleague helped me with the presentation.",
+    "exampleTranslation": "我的同事帮我做了演示。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "col(共同) + league(联盟) → 同一个联盟的人 → 同事",
+    "synonyms": [
+      "coworker",
+      "peer",
+      "associate"
+    ]
+  },
+  {
+    "word": "promotion",
+    "phonetic": "/prəˈmoʊʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "晋升",
+      "促销"
+    ],
+    "example": "She earned a promotion to senior manager.",
+    "exampleTranslation": "她晋升为高级经理。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "pro(向前) + mot(移动) + ion → 向前移动 → 晋升",
+    "synonyms": [
+      "advancement",
+      "upgrade",
+      "raise"
+    ]
+  },
+  {
+    "word": "resign",
+    "phonetic": "/rɪˈzaɪn/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "辞职",
+      "放弃"
+    ],
+    "example": "He decided to resign and start his own business.",
+    "exampleTranslation": "他决定辞职自己创业。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "re(再) + sign(签字) → 再次签字离开 → 辞职",
+    "synonyms": [
+      "quit",
+      "leave",
+      "step down"
+    ]
+  },
+  {
+    "word": "interview",
+    "phonetic": "/ˈɪntərvjuː/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "面试",
+      "采访"
+    ],
+    "example": "I have a job interview next Tuesday.",
+    "exampleTranslation": "下周二我有一个求职面试。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "inter(之间) + view(看) → 互相看 → 面试",
+    "synonyms": [
+      "meeting",
+      "screening",
+      "audition"
+    ]
+  },
+  {
+    "word": "resume",
+    "phonetic": "/ˈrezjuːmeɪ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "简历",
+      "摘要"
+    ],
+    "example": "Please send your resume to the HR department.",
+    "exampleTranslation": "请将简历发送到人力资源部门。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "re(再) + sume(总结) → 再次总结经历 → 简历",
+    "synonyms": [
+      "CV",
+      "bio",
+      "curriculum vitae"
+    ]
+  },
+  {
+    "word": "department",
+    "phonetic": "/dɪˈpɑːrtmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "部门",
+      "系"
+    ],
+    "example": "She works in the marketing department.",
+    "exampleTranslation": "她在市场部工作。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "de(分离) + part(部分) + ment → 分开的部分 → 部门",
+    "synonyms": [
+      "division",
+      "section",
+      "unit"
+    ]
+  },
+  {
+    "word": "budget",
+    "phonetic": "/ˈbʌdʒɪt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "预算"
+    ],
+    "example": "We need to plan the department budget carefully.",
+    "exampleTranslation": "我们需要仔细规划部门预算。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "bud(芽) + get(得到) → 刚发芽就想得到的钱 → 预算",
+    "synonyms": [
+      "allocation",
+      "plan",
+      "fund"
+    ]
+  },
+  {
+    "word": "approval",
+    "phonetic": "/əˈpruːvəl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "批准",
+      "同意"
+    ],
+    "example": "The project needs management approval before proceeding.",
+    "exampleTranslation": "项目需要管理层批准才能继续。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "ap(朝向) + prov(证明) + al → 被证明可以 → 批准",
+    "synonyms": [
+      "consent",
+      "authorization",
+      "permission"
+    ]
+  },
+  {
+    "word": "policy",
+    "phonetic": "/ˈpɑːləsi/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "政策",
+      "方针"
+    ],
+    "example": "The company updated its remote work policy.",
+    "exampleTranslation": "公司更新了远程办公政策。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "poli(城市) + cy → 管理城市的方式 → 政策",
+    "synonyms": [
+      "rule",
+      "guideline",
+      "procedure"
+    ]
+  },
+  {
+    "word": "procedure",
+    "phonetic": "/prəˈsiːdʒər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "程序",
+      "手续"
+    ],
+    "example": "Please follow the standard procedure for submitting expenses.",
+    "exampleTranslation": "请按照标准程序提交报销。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "pro(向前) + ced(走) + ure → 向前走的路 → 程序",
+    "synonyms": [
+      "process",
+      "method",
+      "routine"
+    ]
+  },
+  {
+    "word": "template",
+    "phonetic": "/ˈtempleɪt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "模板",
+      "样板"
+    ],
+    "example": "Use this template for all official documents.",
+    "exampleTranslation": "所有正式文档请使用此模板。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "temple(庙宇) + ate → 庙宇的固定模式 → 模板",
+    "synonyms": [
+      "model",
+      "pattern",
+      "format"
+    ]
+  },
+  {
+    "word": "signature",
+    "phonetic": "/ˈsɪɡnətʃər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "签名",
+      "签字"
+    ],
+    "example": "Please add your signature at the bottom of the document.",
+    "exampleTranslation": "请在文档底部添加您的签名。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "sign(标志) + ature → 做标志的行为 → 签名",
+    "synonyms": [
+      "sign",
+      "autograph",
+      "name"
+    ]
+  },
+  {
+    "word": "attachment",
+    "phonetic": "/əˈtætʃmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "附件",
+      "附属物"
+    ],
+    "example": "Please check the attachment for details.",
+    "exampleTranslation": "详情请查看附件。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "at(朝向) + tach(钉) + ment → 钉上去的东西 → 附件",
+    "synonyms": [
+      "file",
+      "appendix",
+      "enclosure"
+    ]
+  },
+  {
+    "word": "notification",
+    "phonetic": "/ˌnoʊtɪfɪˈkeɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "通知",
+      "通告"
+    ],
+    "example": "You will receive a notification when the task is complete.",
+    "exampleTranslation": "任务完成后您将收到通知。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "noti(知道) + fic(做) + ation → 让人知道 → 通知",
+    "synonyms": [
+      "notice",
+      "alert",
+      "announcement"
+    ]
+  },
+  {
+    "word": "announcement",
+    "phonetic": "/əˈnaʊnsmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "公告",
+      "声明"
+    ],
+    "example": "The company made an announcement about the merger.",
+    "exampleTranslation": "公司发布了关于合并的公告。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "announce(宣布) + ment → 宣布的行为或内容 → 公告",
+    "synonyms": [
+      "declaration",
+      "notice",
+      "statement"
+    ]
+  },
+  {
+    "word": "vacation",
+    "phonetic": "/veɪˈkeɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "假期",
+      "休假"
+    ],
+    "example": "I'm planning to take a two-week vacation in August.",
+    "exampleTranslation": "我计划八月休两周假。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "vac(空) + ation → 清空工作状态的时间 → 假期",
+    "synonyms": [
+      "holiday",
+      "leave",
+      "time off"
+    ]
+  },
+  {
+    "word": "overtime",
+    "phonetic": "/ˈoʊvərtaɪm/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "加班",
+      "超时"
+    ],
+    "example": "We worked overtime to meet the project deadline.",
+    "exampleTranslation": "我们加班以赶上项目截止日期。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "over(超过) + time(时间) → 超过正常工作时间 → 加班",
+    "synonyms": [
+      "extra hours",
+      "additional time",
+      "extended hours"
+    ]
+  },
+  {
+    "word": "absent",
+    "phonetic": "/ˈæbsənt/",
+    "partOfSpeech": "形容词",
+    "meanings": [
+      "缺席的",
+      "不在的"
+    ],
+    "example": "Three employees were absent due to illness.",
+    "exampleTranslation": "三名员工因病缺席。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "ab(离开) + sent(感觉) → 感觉离开了 → 缺席",
+    "synonyms": [
+      "missing",
+      "away",
+      "not present"
+    ]
+  },
+  {
+    "word": "performance",
+    "phonetic": "/pərˈfɔːrməns/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "绩效",
+      "表现",
+      "演出"
+    ],
+    "example": "Her performance this quarter has been excellent.",
+    "exampleTranslation": "她这个季度的表现非常出色。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "perform(表演/执行) + ance → 执行的程度 → 绩效",
+    "synonyms": [
+      "achievement",
+      "execution",
+      "delivery"
+    ]
+  },
+  {
+    "word": "evaluation",
+    "phonetic": "/ɪˌvæljuˈeɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "评估",
+      "评价"
+    ],
+    "example": "The annual performance evaluation is due next month.",
+    "exampleTranslation": "年度绩效评估下月到期。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "e(出) + valu(价值) + ation → 得出价值的过程 → 评估",
+    "synonyms": [
+      "review",
+      "assessment",
+      "appraisal"
+    ]
+  },
+  {
+    "word": "training",
+    "phonetic": "/ˈtreɪnɪŋ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "培训",
+      "训练"
+    ],
+    "example": "All new employees must complete safety training.",
+    "exampleTranslation": "所有新员工必须完成安全培训。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "train(训练) + ing → 训练的行为 → 培训",
+    "synonyms": [
+      "education",
+      "coaching",
+      "instruction"
+    ]
+  },
+  {
+    "word": "orientation",
+    "phonetic": "/ˌɔːriənˈteɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "入职培训",
+      "方向"
+    ],
+    "example": "The orientation program lasts three days.",
+    "exampleTranslation": "入职培训计划为期三天。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "orient(东方/方向) + ation → 找到方向 → 入职引导",
+    "synonyms": [
+      "introduction",
+      "induction",
+      "onboarding"
+    ]
+  },
+  {
+    "word": "assignment",
+    "phonetic": "/əˈsaɪnmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "作业",
+      "任务",
+      "分配"
+    ],
+    "example": "Your next assignment is to review the contract.",
+    "exampleTranslation": "你的下一个任务是审阅合同。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "assign(分配) + ment → 分配下来的任务 → 作业",
+    "synonyms": [
+      "task",
+      "project",
+      "duty"
+    ]
+  },
+  {
+    "word": "responsibility",
+    "phonetic": "/rɪˌspɑːnsəˈbɪləti/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "责任",
+      "职责"
+    ],
+    "example": "It's your responsibility to ensure the project succeeds.",
+    "exampleTranslation": "确保项目成功是你的责任。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "response(回应) + ibility → 必须回应的事 → 责任",
+    "synonyms": [
+      "duty",
+      "obligation",
+      "accountability"
+    ]
+  },
+  {
+    "word": "supervisor",
+    "phonetic": "/ˈsuːpərvaɪzər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "主管",
+      "监工"
+    ],
+    "example": "Please report the issue to your supervisor.",
+    "exampleTranslation": "请将问题报告给你的主管。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "super(上面) + vis(看) + or → 在上面看的人 → 主管",
+    "synonyms": [
+      "manager",
+      "overseer",
+      "boss"
+    ]
+  },
+  {
+    "word": "assistant",
+    "phonetic": "/əˈsɪstənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "助理",
+      "助手"
+    ],
+    "example": "She works as an executive assistant to the CEO.",
+    "exampleTranslation": "她担任CEO的执行助理。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "as(朝向) + sist(站) + ant → 站在旁边帮忙的人 → 助理",
+    "synonyms": [
+      "helper",
+      "aide",
+      "support"
+    ]
+  },
+  {
+    "word": "secretary",
+    "phonetic": "/ˈsekretəri/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "秘书",
+      "书记"
+    ],
+    "example": "The secretary scheduled all the meetings for the week.",
+    "exampleTranslation": "秘书安排了本周所有会议。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "secret(秘密) + ary → 知道秘密的人 → 秘书",
+    "synonyms": [
+      "admin",
+      "clerk",
+      "personal assistant"
+    ]
+  },
+  {
+    "word": "memo",
+    "phonetic": "/ˈmemoʊ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "备忘录",
+      "内部通知"
+    ],
+    "example": "I sent a memo to all department heads about the policy change.",
+    "exampleTranslation": "我就政策变更向所有部门负责人发送了备忘录。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "memor(记忆) + o → 记住的东西 → 备忘录",
+    "synonyms": [
+      "note",
+      "bulletin",
+      "memorandum"
+    ]
+  },
+  {
+    "word": "invoice",
+    "phonetic": "/ˈɪnvɔɪs/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "发票",
+      "账单"
+    ],
+    "example": "Please process the invoice as soon as possible.",
+    "exampleTranslation": "请尽快处理这张发票。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "in(进入) + voice(声音) → 催促入账的声音 → 发票",
+    "synonyms": [
+      "bill",
+      "statement",
+      "receipt"
+    ]
+  },
+  {
+    "word": "expense",
+    "phonetic": "/ɪkˈspens/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "费用",
+      "开支"
+    ],
+    "example": "Please submit all expense reports by Friday.",
+    "exampleTranslation": "请在周五前提交所有费用报销。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "ex(出去) + pense(花费) → 花出去的钱 → 费用",
+    "synonyms": [
+      "cost",
+      "spending",
+      "outlay"
+    ]
+  },
+  {
+    "word": "receipt",
+    "phonetic": "/rɪˈsiːt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "收据",
+      "收到"
+    ],
+    "example": "Keep the receipt for your expense claim.",
+    "exampleTranslation": "保留收据以便报销。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "re(再次) + ceipt(拿) → 再次拿到的凭证 → 收据",
+    "synonyms": [
+      "proof",
+      "ticket",
+      "voucher"
+    ]
+  },
+  {
+    "word": "refund",
+    "phonetic": "/ˈriːfʌnd/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "退款",
+      "退还"
+    ],
+    "example": "You can request a full refund within 30 days.",
+    "exampleTranslation": "您可以在30天内申请全额退款。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "re(回) + fund(基金/钱) → 钱回来 → 退款",
+    "synonyms": [
+      "reimbursement",
+      "return",
+      "repayment"
+    ]
+  },
+  {
+    "word": "reimbursement",
+    "phonetic": "/ˌriːɪmˈbɜːrsmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "报销",
+      "补偿"
+    ],
+    "example": "Submit your reimbursement request with supporting receipts.",
+    "exampleTranslation": "提交报销申请并附上收据。",
+    "category": "office",
+    "difficulty": 3,
+    "memoryTips": "re(回) + imburse(钱包) + ment → 回到钱包的钱 → 报销",
+    "synonyms": [
+      "repayment",
+      "compensation",
+      "refund"
+    ]
+  },
+  {
+    "word": "complaint",
+    "phonetic": "/kəmˈpleɪnt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "投诉",
+      "抱怨"
+    ],
+    "example": "We received a customer complaint about the product quality.",
+    "exampleTranslation": "我们收到了关于产品质量的客户投诉。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "com(共同) + plain(抱怨) + t → 一起抱怨 → 投诉",
+    "synonyms": [
+      "grievance",
+      "objection",
+      "protest"
+    ]
+  },
+  {
+    "word": "resolution",
+    "phonetic": "/ˌrezəˈluːʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "解决方案",
+      "决心"
+    ],
+    "example": "We need to find a resolution to this problem.",
+    "exampleTranslation": "我们需要找到这个问题的解决方案。",
+    "category": "office",
+    "difficulty": 3,
+    "memoryTips": "re(再) + solut(解开) + ion → 重新解开 → 解决",
+    "synonyms": [
+      "solution",
+      "settlement",
+      "answer"
+    ]
+  },
+  {
+    "word": "negotiation",
+    "phonetic": "/nɪˌɡoʊʃiˈeɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "谈判",
+      "协商"
+    ],
+    "example": "The salary negotiation was successful.",
+    "exampleTranslation": "薪资谈判很成功。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "negotiate(谈判) + ion → 谈判的行为 → 谈判",
+    "synonyms": [
+      "discussion",
+      "bargaining",
+      "dialogue"
+    ]
+  },
+  {
+    "word": "communication",
+    "phonetic": "/kəˌmjuːnɪˈkeɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "沟通",
+      "通信"
+    ],
+    "example": "Good communication is essential for teamwork.",
+    "exampleTranslation": "良好的沟通对团队合作至关重要。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "com(共同) + munic(服务) + ation → 共同服务于信息 → 沟通",
+    "synonyms": [
+      "interaction",
+      "exchange",
+      "contact"
+    ]
+  },
+  {
+    "word": "discussion",
+    "phonetic": "/dɪˈskʌʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "讨论",
+      "探讨"
+    ],
+    "example": "We had a long discussion about the new policy.",
+    "exampleTranslation": "我们就新政策进行了长时间的讨论。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "dis(分开) + cuss(摇) + ion → 各摇各的→各抒己见 → 讨论",
+    "synonyms": [
+      "debate",
+      "conversation",
+      "dialogue"
+    ]
+  },
+  {
+    "word": "suggestion",
+    "phonetic": "/səˈdʒestʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "建议",
+      "暗示"
+    ],
+    "example": "Thank you for your suggestion. I'll consider it.",
+    "exampleTranslation": "谢谢你的建议，我会考虑的。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "sug(下面) + gest(携带) + ion → 从下面提出 → 建议",
+    "synonyms": [
+      "recommendation",
+      "advice",
+      "proposal"
+    ]
+  },
+  {
+    "word": "feedback",
+    "phonetic": "/ˈfiːdbæk/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "反馈",
+      "回馈"
+    ],
+    "example": "Your feedback helps us improve.",
+    "exampleTranslation": "您的反馈帮助我们改进。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "feed(喂) + back(回来) → 喂回来的信息 → 反馈",
+    "synonyms": [
+      "response",
+      "comment",
+      "review"
+    ]
+  },
+  {
+    "word": "improvement",
+    "phonetic": "/ɪmˈpruːvmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "改进",
+      "改善"
+    ],
+    "example": "There has been a significant improvement in quality.",
+    "exampleTranslation": "质量有了显著改善。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "improve(改善) + ment → 改善的行为或结果 → 改进",
+    "synonyms": [
+      "enhancement",
+      "progress",
+      "upgrade"
+    ]
+  },
+  {
+    "word": "innovation",
+    "phonetic": "/ˌɪnəˈveɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "创新",
+      "革新"
+    ],
+    "example": "Innovation is the key to staying competitive.",
+    "exampleTranslation": "创新是保持竞争力的关键。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "in(进入) + nov(新) + ation → 进入新的状态 → 创新",
+    "synonyms": [
+      "creativity",
+      "invention",
+      "breakthrough"
+    ]
+  },
+  {
+    "word": "strategy",
+    "phonetic": "/ˈstrætədʒi/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "策略",
+      "战略"
+    ],
+    "example": "We need a new strategy for the next quarter.",
+    "exampleTranslation": "我们需要为下季度制定新策略。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "strat(军队) + egy → 军队的部署 → 策略",
+    "synonyms": [
+      "plan",
+      "approach",
+      "tactic"
+    ]
+  },
+  {
+    "word": "objective",
+    "phonetic": "/əbˈdʒektɪv/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "目标",
+      "目的"
+    ],
+    "example": "Our main objective is to increase customer satisfaction.",
+    "exampleTranslation": "我们的主要目标是提高客户满意度。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "ob(朝向) + ject(投射) + ive → 投出去的目标 → 目标",
+    "synonyms": [
+      "goal",
+      "aim",
+      "target"
+    ]
+  },
+  {
+    "word": "benchmark",
+    "phonetic": "/ˈbentʃmɑːrk/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "基准",
+      "标杆"
+    ],
+    "example": "We set a benchmark for quality in the industry.",
+    "exampleTranslation": "我们树立了行业质量标杆。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "bench(长凳) + mark(标记) → 测量标记 → 基准",
+    "synonyms": [
+      "standard",
+      "reference",
+      "yardstick"
+    ]
+  },
+  {
+    "word": "deadline",
+    "phonetic": "/ˈdedlaɪn/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "截止日期"
+    ],
+    "example": "The deadline is next Monday.",
+    "exampleTranslation": "截止日期是下周一。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "dead(死) + line(线) → 死线 → 截止",
+    "synonyms": [
+      "due date",
+      "limit",
+      "cutoff"
+    ]
+  },
+  {
+    "word": "itinerary",
+    "phonetic": "/aɪˈtɪnəreri/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "行程",
+      "旅行计划"
+    ],
+    "example": "Please review the itinerary for your business trip.",
+    "exampleTranslation": "请查看您出差的行程。",
+    "category": "office",
+    "difficulty": 3,
+    "memoryTips": "it(走) + iner(道路) + ary → 走的路线 → 行程",
+    "synonyms": [
+      "schedule",
+      "route",
+      "plan"
+    ]
+  },
+  {
+    "word": "accommodation",
+    "phonetic": "/əˌkɑːməˈdeɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "住宿",
+      "膳宿"
+    ],
+    "example": "The company will pay for your accommodation during the trip.",
+    "exampleTranslation": "公司将在出差期间支付您的住宿费用。",
+    "category": "office",
+    "difficulty": 3,
+    "memoryTips": "ac(朝向) + commod(方便) + ation → 提供方便的地方 → 住宿",
+    "synonyms": [
+      "lodging",
+      "housing",
+      "hotel"
+    ]
+  },
+  {
+    "word": "expense",
+    "phonetic": "/ɪkˈspens/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "费用",
+      "开销"
+    ],
+    "example": "All travel expenses will be covered.",
+    "exampleTranslation": "所有差旅费用将由公司承担。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "ex(出去) + pense(花费) → 花出去的钱 → 费用",
+    "synonyms": [
+      "cost",
+      "charge",
+      "fee"
+    ]
+  },
+  {
+    "word": "allowance",
+    "phonetic": "/əˈlaʊəns/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "津贴",
+      "补贴"
+    ],
+    "example": "You'll receive a daily meal allowance of $50.",
+    "exampleTranslation": "您将获得每天50美元的餐费补贴。",
+    "category": "office",
+    "difficulty": 2,
+    "memoryTips": "allow(允许) + ance → 允许额外拿的钱 → 补贴",
+    "synonyms": [
+      "subsidy",
+      "stipend",
+      "benefit"
+    ]
+  },
+  {
+    "word": "passport",
+    "phonetic": "/ˈpæspɔːrt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "护照"
+    ],
+    "example": "Don't forget to bring your passport on the business trip.",
+    "exampleTranslation": "出差别忘了带护照。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "pass(通过) + port(港口) → 通过港口的通行证 → 护照",
+    "synonyms": [
+      "travel document",
+      "ID",
+      "visa"
+    ]
+  },
+  {
+    "word": "visa",
+    "phonetic": "/ˈviːzə/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "签证"
+    ],
+    "example": "You need a visa to enter the country.",
+    "exampleTranslation": "入境该国需要签证。",
+    "category": "office",
+    "difficulty": 1,
+    "memoryTips": "visa(谐音\\\"维萨\\\") → 维护安全的通行证 → 签证",
+    "synonyms": [
+      "permit",
+      "entry pass",
+      "travel authorization"
+    ]
+  },
+  {
+    "word": "algorithm",
+    "phonetic": "/ˈælɡərɪðəm/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "算法",
+      "计算程序"
+    ],
+    "example": "We need to optimize the search algorithm for better performance.",
+    "exampleTranslation": "我们需要优化搜索算法以获得更好的性能。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "algor(阿拉伯数字) + ithm → 阿拉伯数字的计算方法 → 算法",
+    "synonyms": [
+      "procedure",
+      "formula",
+      "method"
+    ]
+  },
+  {
+    "word": "refactor",
+    "phonetic": "/ˌriːˈfæktər/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "重构",
+      "代码重构"
+    ],
+    "example": "We should refactor this module to improve readability.",
+    "exampleTranslation": "我们应该重构这个模块以提高可读性。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "re(重新) + factor(因子/构建) → 重新构建 → 重构",
+    "synonyms": [
+      "restructure",
+      "reorganize",
+      "optimize"
+    ]
+  },
+  {
+    "word": "debug",
+    "phonetic": "/diːˈbʌɡ/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "调试",
+      "除错"
+    ],
+    "example": "It took me three hours to debug this issue.",
+    "exampleTranslation": "我花了三个小时来调试这个问题。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "de(去除) + bug(虫子/错误) → 去除错误 → 调试",
+    "synonyms": [
+      "troubleshoot",
+      "fix",
+      "resolve"
+    ]
+  },
+  {
+    "word": "deploy",
+    "phonetic": "/dɪˈplɔɪ/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "部署",
+      "发布",
+      "调度"
+    ],
+    "example": "We will deploy the new version to production tonight.",
+    "exampleTranslation": "我们今晚将新版本部署到生产环境。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "de(下) + ploy(折叠) → 展开部署 → 部署",
+    "synonyms": [
+      "release",
+      "publish",
+      "install"
+    ]
+  },
+  {
+    "word": "repository",
+    "phonetic": "/rɪˈpɑːzətɔːri/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "仓库",
+      "存储库",
+      "代码库"
+    ],
+    "example": "Please push your changes to the repository before the review.",
+    "exampleTranslation": "请在代码评审前将更改推送到代码库。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "re(再次) + pos(放置) + itory → 反复放置的地方 → 仓库",
+    "synonyms": [
+      "repo",
+      "storage",
+      "archive"
+    ]
+  },
+  {
+    "word": "compile",
+    "phonetic": "/kəmˈpaɪl/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "编译",
+      "汇编"
+    ],
+    "example": "The code failed to compile due to a syntax error.",
+    "exampleTranslation": "由于语法错误，代码编译失败。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "com(共同) + pile(堆) → 堆到一起 → 编译",
+    "synonyms": [
+      "build",
+      "assemble",
+      "interpret"
+    ]
+  },
+  {
+    "word": "framework",
+    "phonetic": "/ˈfreɪmwɜːrk/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "框架",
+      "结构",
+      "体系"
+    ],
+    "example": "We're using SwiftUI as our primary development framework.",
+    "exampleTranslation": "我们使用SwiftUI作为主要开发框架。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "frame(框架) + work(工作) → 工作的框架 → 框架",
+    "synonyms": [
+      "platform",
+      "architecture",
+      "infrastructure"
+    ]
+  },
+  {
+    "word": "interface",
+    "phonetic": "/ˈɪntərfeɪs/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "界面",
+      "接口",
+      "交互"
+    ],
+    "example": "The user interface should be intuitive and easy to navigate.",
+    "exampleTranslation": "用户界面应该直观且易于导航。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "inter(之间) + face(面) → 之间的面 → 接口/界面",
+    "synonyms": [
+      "UI",
+      "API",
+      "frontend"
+    ]
+  },
+  {
+    "word": "iteration",
+    "phonetic": "/ˌɪtəˈreɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "迭代",
+      "循环",
+      "反复"
+    ],
+    "example": "We're on the third iteration of the design prototype.",
+    "exampleTranslation": "我们正处于设计原型的第三次迭代。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "iter(再次) + ation → 再次做 → 迭代",
+    "synonyms": [
+      "cycle",
+      "version",
+      "loop"
+    ]
+  },
+  {
+    "word": "asynchronous",
+    "phonetic": "/eɪˈsɪŋkrənəs/",
+    "partOfSpeech": "形容词",
+    "meanings": [
+      "异步的",
+      "不同时的"
+    ],
+    "example": "We use async/await to handle asynchronous operations in Swift.",
+    "exampleTranslation": "我们使用async/await来处理Swift中的异步操作。",
+    "category": "development",
+    "difficulty": 3,
+    "memoryTips": "a(不) + syn(同步) + chronous(时间) → 不同步的时间 → 异步",
+    "synonyms": [
+      "non-blocking",
+      "concurrent",
+      "parallel"
+    ]
+  },
+  {
+    "word": "middleware",
+    "phonetic": "/ˈmɪdlwɛr/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "中间件",
+      "中介软件"
+    ],
+    "example": "The middleware handles authentication and logging for all requests.",
+    "exampleTranslation": "中间件处理所有请求的身份验证和日志记录。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "middle(中间) + ware(软件) → 中间的软件 → 中间件",
+    "synonyms": [
+      "bridge",
+      "connector",
+      "gateway"
+    ]
+  },
+  {
+    "word": "scalability",
+    "phonetic": "/ˌskeɪləˈbɪləti/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "可扩展性",
+      "伸缩性"
+    ],
+    "example": "The system's scalability allows it to handle millions of users.",
+    "exampleTranslation": "系统的可扩展性使其能够处理数百万用户。",
+    "category": "development",
+    "difficulty": 3,
+    "memoryTips": "scale(扩展) + ability(能力) → 扩展的能力 → 可扩展性",
+    "synonyms": [
+      "flexibility",
+      "extensibility",
+      "elasticity"
+    ]
+  },
+  {
+    "word": "encapsulation",
+    "phonetic": "/ɪnˌkæpsjuˈleɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "封装",
+      "封装性"
+    ],
+    "example": "Encapsulation is one of the four fundamental OOP concepts.",
+    "exampleTranslation": "封装是面向对象编程的四个基本概念之一。",
+    "category": "development",
+    "difficulty": 3,
+    "memoryTips": "en(使) + capsul( capsule胶囊) + ation → 装入胶囊 → 封装",
+    "synonyms": [
+      "information hiding",
+      "data hiding",
+      "abstraction"
+    ]
+  },
+  {
+    "word": "polymorphism",
+    "phonetic": "/ˌpɒliˈmɔːrfɪzəm/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "多态",
+      "多态性"
+    ],
+    "example": "Polymorphism allows objects of different types to be treated uniformly.",
+    "exampleTranslation": "多态性允许将不同类型的对象统一处理。",
+    "category": "development",
+    "difficulty": 4,
+    "memoryTips": "poly(多) + morph(形态) + ism → 多种形态 → 多态",
+    "synonyms": [
+      "subtype polymorphism",
+      "dynamic dispatch",
+      "overriding"
+    ]
+  },
+  {
+    "word": "recursion",
+    "phonetic": "/rɪˈkɜːrʒən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "递归",
+      "循环调用"
+    ],
+    "example": "The factorial function is a classic example of recursion.",
+    "exampleTranslation": "阶乘函数是递归的经典示例。",
+    "category": "development",
+    "difficulty": 3,
+    "memoryTips": "re(回) + curs(跑) + ion → 跑回来 → 递归",
+    "synonyms": [
+      "self-reference",
+      "circular definition",
+      "loop"
+    ]
+  },
+  {
+    "word": "dependency",
+    "phonetic": "/dɪˈpendənsi/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "依赖",
+      "依赖项"
+    ],
+    "example": "We need to update the project dependencies to their latest versions.",
+    "exampleTranslation": "我们需要将项目依赖项更新到最新版本。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "de(下) + pend(悬挂) + ency → 挂在下面的东西 → 依赖",
+    "synonyms": [
+      "requirement",
+      "module",
+      "library"
+    ]
+  },
+  {
+    "word": "abstraction",
+    "phonetic": "/æbˈstrækʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "抽象",
+      "抽象化"
+    ],
+    "example": "Abstraction helps to reduce complexity by hiding unnecessary details.",
+    "exampleTranslation": "抽象化通过隐藏不必要的细节来帮助降低复杂性。",
+    "category": "development",
+    "difficulty": 3,
+    "memoryTips": "ab(离开) + tract(拉) + ion → 拉离具体事物 → 抽象",
+    "synonyms": [
+      "concept",
+      "generalization",
+      "model"
+    ]
+  },
+  {
+    "word": "persistence",
+    "phonetic": "/pərˈsɪstəns/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "持久化",
+      "持续性"
+    ],
+    "example": "We use Core Data for data persistence in iOS apps.",
+    "exampleTranslation": "我们在iOS应用中使用Core Data进行数据持久化。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "per(始终) + sist(站立) + ence → 始终站立 → 持久化",
+    "synonyms": [
+      "storage",
+      "durability",
+      "retention"
+    ]
+  },
+  {
+    "word": "variable",
+    "phonetic": "/ˈveriəbl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "变量",
+      "可变物"
+    ],
+    "example": "Declare a variable to store the user's name.",
+    "exampleTranslation": "声明一个变量来存储用户名。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "vary(变化) + able → 可以变化的东西 → 变量",
+    "synonyms": [
+      "parameter",
+      "value",
+      "identifier"
+    ]
+  },
+  {
+    "word": "function",
+    "phonetic": "/ˈfʌŋkʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "函数",
+      "功能"
+    ],
+    "example": "This function calculates the total price.",
+    "exampleTranslation": "这个函数计算总价。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "funct(做) + ion → 做某事的代码块 → 函数",
+    "synonyms": [
+      "method",
+      "procedure",
+      "routine"
+    ]
+  },
+  {
+    "word": "class",
+    "phonetic": "/klæs/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "类",
+      "班级"
+    ],
+    "example": "Create a class to represent a user.",
+    "exampleTranslation": "创建一个类来表示用户。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "class(分类) → 对事物进行分类的模板 → 类",
+    "synonyms": [
+      "type",
+      "category",
+      "model"
+    ]
+  },
+  {
+    "word": "object",
+    "phonetic": "/ˈɑːbdʒekt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "对象",
+      "物体"
+    ],
+    "example": "Each user is an object of the User class.",
+    "exampleTranslation": "每个用户都是User类的一个对象。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "ob(朝向) + ject(投射) → 投射出来的实体 → 对象",
+    "synonyms": [
+      "instance",
+      "entity",
+      "thing"
+    ]
+  },
+  {
+    "word": "inheritance",
+    "phonetic": "/ɪnˈherɪtəns/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "继承",
+      "遗传"
+    ],
+    "example": "Inheritance allows a class to inherit properties from another class.",
+    "exampleTranslation": "继承允许一个类从另一个类继承属性。",
+    "category": "development",
+    "difficulty": 3,
+    "memoryTips": "inherit(继承) + ance → 继承的行为 → 继承",
+    "synonyms": [
+      "heritage",
+      "derivation",
+      "subclassing"
+    ]
+  },
+  {
+    "word": "module",
+    "phonetic": "/ˈmɑːdʒuːl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "模块",
+      "组件"
+    ],
+    "example": "We split the code into separate modules.",
+    "exampleTranslation": "我们将代码分成独立的模块。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "mod(模式) + ule → 独立模式的部分 → 模块",
+    "synonyms": [
+      "component",
+      "package",
+      "unit"
+    ]
+  },
+  {
+    "word": "library",
+    "phonetic": "/ˈlaɪbrəri/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "库",
+      "图书馆"
+    ],
+    "example": "We use the standard library for common operations.",
+    "exampleTranslation": "我们使用标准库进行常见操作。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "liber(书) + ary → 放书的地方 → 库",
+    "synonyms": [
+      "package",
+      "collection",
+      "repository"
+    ]
+  },
+  {
+    "word": "database",
+    "phonetic": "/ˈdeɪtəbeɪs/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "数据库"
+    ],
+    "example": "The application stores data in a relational database.",
+    "exampleTranslation": "应用程序将数据存储在关系数据库中。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "data(数据) + base(基地) → 数据的基地 → 数据库",
+    "synonyms": [
+      "datastore",
+      "repository",
+      "db"
+    ]
+  },
+  {
+    "word": "query",
+    "phonetic": "/ˈkwɪri/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "查询",
+      "询问"
+    ],
+    "example": "The database query returned 100 results.",
+    "exampleTranslation": "数据库查询返回了100条结果。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "quer(询问) + y → 询问数据 → 查询",
+    "synonyms": [
+      "search",
+      "request",
+      "question"
+    ]
+  },
+  {
+    "word": "index",
+    "phonetic": "/ˈɪndeks/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "索引",
+      "指数"
+    ],
+    "example": "Adding an index improves query performance.",
+    "exampleTranslation": "添加索引可以提高查询性能。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "in(里面) + dex(指示) → 在里面指示位置 → 索引",
+    "synonyms": [
+      "pointer",
+      "reference",
+      "catalog"
+    ]
+  },
+  {
+    "word": "cache",
+    "phonetic": "/kæʃ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "缓存",
+      "高速缓冲"
+    ],
+    "example": "The app caches data to reduce loading time.",
+    "exampleTranslation": "应用程序缓存数据以减少加载时间。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "cache(隐藏处) → 藏起来快速取用的数据 → 缓存",
+    "synonyms": [
+      "buffer",
+      "store",
+      "memory"
+    ]
+  },
+  {
+    "word": "thread",
+    "phonetic": "/θred/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "线程",
+      "线索"
+    ],
+    "example": "Each request runs on a separate thread.",
+    "exampleTranslation": "每个请求在独立的线程上运行。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "thread(线) → 像线一样并行的执行路径 → 线程",
+    "synonyms": [
+      "process",
+      "task",
+      "execution"
+    ]
+  },
+  {
+    "word": "process",
+    "phonetic": "/ˈprɑːses/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "进程",
+      "过程"
+    ],
+    "example": "The process uses about 200MB of memory.",
+    "exampleTranslation": "该进程使用约200MB内存。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "pro(向前) + cess(走) → 向前走的程序 → 进程",
+    "synonyms": [
+      "program",
+      "task",
+      "operation"
+    ]
+  },
+  {
+    "word": "memory",
+    "phonetic": "/ˈmeməri/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "内存",
+      "记忆"
+    ],
+    "example": "The application requires at least 4GB of memory.",
+    "exampleTranslation": "该应用程序至少需要4GB内存。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "memor(记忆) + y → 电脑的记忆 → 内存",
+    "synonyms": [
+      "RAM",
+      "storage",
+      "capacity"
+    ]
+  },
+  {
+    "word": "storage",
+    "phonetic": "/ˈstɔːrɪdʒ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "存储",
+      "储存"
+    ],
+    "example": "The device has 256GB of storage.",
+    "exampleTranslation": "该设备有256GB存储空间。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "store(储存) + age → 储存的状态 → 存储",
+    "synonyms": [
+      "disk",
+      "space",
+      "capacity"
+    ]
+  },
+  {
+    "word": "network",
+    "phonetic": "/ˈnetwɜːrk/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "网络",
+      "网路"
+    ],
+    "example": "The application connects to the server over the network.",
+    "exampleTranslation": "应用程序通过网络连接到服务器。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "net(网) + work(工作) → 网状的连接 → 网络",
+    "synonyms": [
+      "internet",
+      "connection",
+      "web"
+    ]
+  },
+  {
+    "word": "server",
+    "phonetic": "/ˈsɜːrvər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "服务器",
+      "服务程序"
+    ],
+    "example": "The server handles thousands of requests per second.",
+    "exampleTranslation": "服务器每秒处理数千个请求。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "serve(服务) + er → 提供服务的机器 → 服务器",
+    "synonyms": [
+      "host",
+      "machine",
+      "backend"
+    ]
+  },
+  {
+    "word": "client",
+    "phonetic": "/ˈklaɪənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "客户端",
+      "客户"
+    ],
+    "example": "The client sends requests to the server.",
+    "exampleTranslation": "客户端向服务器发送请求。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "cli(倾斜) + ent → 倾斜依赖服务的一方 → 客户端",
+    "synonyms": [
+      "app",
+      "browser",
+      "frontend"
+    ]
+  },
+  {
+    "word": "API",
+    "phonetic": "/ˌeɪpiːˈaɪ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "应用程序接口"
+    ],
+    "example": "We use REST APIs to communicate between services.",
+    "exampleTranslation": "我们使用REST API在服务之间通信。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "A(pplication) P(rogramming) I(nterface) → 程序接口",
+    "synonyms": [
+      "endpoint",
+      "service",
+      "interface"
+    ]
+  },
+  {
+    "word": "endpoint",
+    "phonetic": "/ˈendpɔɪnt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "端点",
+      "终点"
+    ],
+    "example": "The API has an endpoint for user authentication.",
+    "exampleTranslation": "API有一个用于用户认证的端点。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "end(结束) + point(点) → 请求的终点 → 端点",
+    "synonyms": [
+      "URL",
+      "route",
+      "path"
+    ]
+  },
+  {
+    "word": "request",
+    "phonetic": "/rɪˈkwest/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "请求",
+      "要求"
+    ],
+    "example": "The client sends a GET request to fetch data.",
+    "exampleTranslation": "客户端发送GET请求来获取数据。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "re(再) + quest(寻求) → 反复寻求 → 请求",
+    "synonyms": [
+      "query",
+      "call",
+      "demand"
+    ]
+  },
+  {
+    "word": "response",
+    "phonetic": "/rɪˈspɑːns/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "响应",
+      "回复"
+    ],
+    "example": "The server returns a JSON response.",
+    "exampleTranslation": "服务器返回JSON响应。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "re(回) + spons(承诺) + e → 回应的承诺 → 响应",
+    "synonyms": [
+      "reply",
+      "answer",
+      "result"
+    ]
+  },
+  {
+    "word": "authentication",
+    "phonetic": "/ɔːˌθentɪˈkeɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "身份验证",
+      "认证"
+    ],
+    "example": "Two-factor authentication adds an extra layer of security.",
+    "exampleTranslation": "双因素认证增加了额外的安全层。",
+    "category": "development",
+    "difficulty": 3,
+    "memoryTips": "authen(真正的) + tic + ation → 验证是否真正 → 认证",
+    "synonyms": [
+      "login",
+      "verification",
+      "identity"
+    ]
+  },
+  {
+    "word": "authorization",
+    "phonetic": "/ˌɔːθərəˈzeɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "授权",
+      "权限"
+    ],
+    "example": "The user needs authorization to access this resource.",
+    "exampleTranslation": "用户需要授权才能访问此资源。",
+    "category": "development",
+    "difficulty": 3,
+    "memoryTips": "author(权威) + ization → 权威给予的权力 → 授权",
+    "synonyms": [
+      "permission",
+      "access",
+      "privilege"
+    ]
+  },
+  {
+    "word": "encryption",
+    "phonetic": "/ɪnˈkrɪpʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "加密",
+      "密码学"
+    ],
+    "example": "All data is encrypted before transmission.",
+    "exampleTranslation": "所有数据在传输前都会加密。",
+    "category": "development",
+    "difficulty": 3,
+    "memoryTips": "en(使) + crypt(隐藏的) + ion → 使隐藏 → 加密",
+    "synonyms": [
+      "security",
+      "cipher",
+      "encoding"
+    ]
+  },
+  {
+    "word": "firewall",
+    "phonetic": "/ˈfaɪrwɔːl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "防火墙"
+    ],
+    "example": "The firewall blocks unauthorized access.",
+    "exampleTranslation": "防火墙阻止未经授权的访问。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "fire(火) + wall(墙) → 阻止火灾蔓延的墙 → 防火墙",
+    "synonyms": [
+      "security",
+      "barrier",
+      "shield"
+    ]
+  },
+  {
+    "word": "backup",
+    "phonetic": "/ˈbækʌp/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "备份",
+      "后备"
+    ],
+    "example": "Make sure to backup your data regularly.",
+    "exampleTranslation": "确保定期备份数据。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "back(回) + up(上) → 退回来放上面的 → 备份",
+    "synonyms": [
+      "copy",
+      "restore",
+      "archive"
+    ]
+  },
+  {
+    "word": "version",
+    "phonetic": "/ˈvɜːrʒən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "版本",
+      "版本号"
+    ],
+    "example": "The latest version includes several bug fixes.",
+    "exampleTranslation": "最新版本包含了多个错误修复。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "vers(转) + ion → 转出来的新版本 → 版本",
+    "synonyms": [
+      "release",
+      "edition",
+      "update"
+    ]
+  },
+  {
+    "word": "bug",
+    "phonetic": "/bʌɡ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "错误",
+      "缺陷"
+    ],
+    "example": "We found a critical bug in the login system.",
+    "exampleTranslation": "我们在登录系统中发现了一个严重错误。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "bug(虫子) → 像虫子一样烦人的问题 → 错误",
+    "synonyms": [
+      "error",
+      "defect",
+      "issue"
+    ]
+  },
+  {
+    "word": "patch",
+    "phonetic": "/pætʃ/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "补丁",
+      "修补"
+    ],
+    "example": "A security patch was released yesterday.",
+    "exampleTranslation": "昨天发布了一个安全补丁。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "patch(补丁) → 缝补衣服 → 修补代码 → 补丁",
+    "synonyms": [
+      "fix",
+      "update",
+      "hotfix"
+    ]
+  },
+  {
+    "word": "migration",
+    "phonetic": "/maɪˈɡreɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "迁移",
+      "移植"
+    ],
+    "example": "The database migration took three hours.",
+    "exampleTranslation": "数据库迁移花了三个小时。",
+    "category": "development",
+    "difficulty": 3,
+    "memoryTips": "migr(移动) + ation → 移动的行为 → 迁移",
+    "synonyms": [
+      "transfer",
+      "move",
+      "conversion"
+    ]
+  },
+  {
+    "word": "configuration",
+    "phonetic": "/kənˌfɪɡjəˈreɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "配置",
+      "设置"
+    ],
+    "example": "The configuration file contains all the settings.",
+    "exampleTranslation": "配置文件包含所有设置。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "con(共同) + figur(形状) + ation → 共同形成的方式 → 配置",
+    "synonyms": [
+      "settings",
+      "setup",
+      "options"
+    ]
+  },
+  {
+    "word": "environment",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "环境",
+      "运行环境"
+    ],
+    "example": "We have separate environments for development and production.",
+    "exampleTranslation": "我们有开发和生产两个独立的环境。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "environ(周围) + ment → 周围的条件 → 环境",
+    "synonyms": [
+      "setting",
+      "platform",
+      "context"
+    ]
+  },
+  {
+    "word": "container",
+    "phonetic": "/kənˈteɪnər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "容器",
+      "集装箱"
+    ],
+    "example": "We use Docker containers to deploy our services.",
+    "exampleTranslation": "我们使用Docker容器来部署服务。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "contain(包含) + er → 包含东西的东西 → 容器",
+    "synonyms": [
+      "box",
+      "pod",
+      "docker"
+    ]
+  },
+  {
+    "word": "virtual",
+    "phonetic": "/ˈvɜːrtʃuəl/",
+    "partOfSpeech": "形容词",
+    "meanings": [
+      "虚拟的",
+      "实质上的"
+    ],
+    "example": "We run virtual machines to test different operating systems.",
+    "exampleTranslation": "我们运行虚拟机来测试不同的操作系统。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "virtu(美德/有效) + al → 有效但非实体 → 虚拟的",
+    "synonyms": [
+      "simulated",
+      "digital",
+      "emulated"
+    ]
+  },
+  {
+    "word": "terminal",
+    "phonetic": "/ˈtɜːrmɪnl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "终端",
+      "终端机"
+    ],
+    "example": "Open the terminal to run the command.",
+    "exampleTranslation": "打开终端来运行命令。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "termin(边界) + al → 到达边界的点 → 终点/终端",
+    "synonyms": [
+      "console",
+      "command line",
+      "shell"
+    ]
+  },
+  {
+    "word": "command",
+    "phonetic": "/kəˈmænd/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "命令",
+      "指令"
+    ],
+    "example": "Run this command to install the package.",
+    "exampleTranslation": "运行此命令来安装软件包。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "com(共同) + mand(命令) → 共同的命令 → 指令",
+    "synonyms": [
+      "instruction",
+      "directive",
+      "order"
+    ]
+  },
+  {
+    "word": "parameter",
+    "phonetic": "/pəˈræmɪtər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "参数",
+      "参变量"
+    ],
+    "example": "The function takes two parameters: name and age.",
+    "exampleTranslation": "该函数接受两个参数：姓名和年龄。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "para(旁边) + meter(测量) → 旁边测量的值 → 参数",
+    "synonyms": [
+      "argument",
+      "variable",
+      "input"
+    ]
+  },
+  {
+    "word": "argument",
+    "phonetic": "/ˈɑːrɡjumənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "参数",
+      "争论"
+    ],
+    "example": "Pass the argument as a string.",
+    "exampleTranslation": "将参数作为字符串传递。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "argu(辩论) + ment → 传递进去的值 → 参数",
+    "synonyms": [
+      "parameter",
+      "input",
+      "value"
+    ]
+  },
+  {
+    "word": "syntax",
+    "phonetic": "/ˈsɪntæks/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "语法",
+      "句法"
+    ],
+    "example": "Python has a simple and readable syntax.",
+    "exampleTranslation": "Python有简单易读的语法。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "syn(共同) + tax(排列) → 共同排列的规则 → 语法",
+    "synonyms": [
+      "structure",
+      "grammar",
+      "format"
+    ]
+  },
+  {
+    "word": "semantics",
+    "phonetic": "/sɪˈmæntɪks/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "语义",
+      "含义"
+    ],
+    "example": "The syntax is correct but the semantics are wrong.",
+    "exampleTranslation": "语法正确但语义错误。",
+    "category": "development",
+    "difficulty": 3,
+    "memoryTips": "seman(意义) + tics → 意义的学问 → 语义",
+    "synonyms": [
+      "meaning",
+      "interpretation",
+      "context"
+    ]
+  },
+  {
+    "word": "compiler",
+    "phonetic": "/kəmˈpaɪlər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "编译器"
+    ],
+    "example": "The compiler converts source code to machine code.",
+    "exampleTranslation": "编译器将源代码转换为机器码。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "compile(编译) + er → 编译的工具 → 编译器",
+    "synonyms": [
+      "builder",
+      "translator",
+      "interpreter"
+    ]
+  },
+  {
+    "word": "runtime",
+    "phonetic": "/ˈrʌntaɪm/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "运行时",
+      "运行时间"
+    ],
+    "example": "The error occurred at runtime, not during compilation.",
+    "exampleTranslation": "错误发生在运行时，而不是编译期间。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "run(运行) + time(时间) → 运行时的时间 → 运行时",
+    "synonyms": [
+      "execution",
+      "live",
+      "operation"
+    ]
+  },
+  {
+    "word": "exception",
+    "phonetic": "/ɪkˈsepʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "异常",
+      "例外"
+    ],
+    "example": "The program threw an exception when the file was not found.",
+    "exampleTranslation": "文件未找到时程序抛出了异常。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "ex(出去) + cept(拿) + ion → 拿出去的情况 → 异常",
+    "synonyms": [
+      "error",
+      "fault",
+      "crash"
+    ]
+  },
+  {
+    "word": "callback",
+    "phonetic": "/ˈkɔːlbæk/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "回调",
+      "回呼"
+    ],
+    "example": "The callback function is executed after the data loads.",
+    "exampleTranslation": "回调函数在数据加载后执行。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "call(呼叫) + back(回来) → 呼叫后回来的函数 → 回调",
+    "synonyms": [
+      "handler",
+      "listener",
+      "hook"
+    ]
+  },
+  {
+    "word": "promise",
+    "phonetic": "/ˈprɑːmɪs/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "承诺",
+      "Promise对象"
+    ],
+    "example": "The function returns a Promise that resolves with the data.",
+    "exampleTranslation": "该函数返回一个解析为数据的Promise。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "promise(承诺) → 未来会给你的东西 → Promise",
+    "synonyms": [
+      "future",
+      "deferred",
+      "async"
+    ]
+  },
+  {
+    "word": "event",
+    "phonetic": "/ɪˈvent/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "事件",
+      "活动"
+    ],
+    "example": "The button click triggers an event.",
+    "exampleTranslation": "按钮点击触发一个事件。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "e(出) + vent(来) → 出来的事情 → 事件",
+    "synonyms": [
+      "action",
+      "trigger",
+      "occurrence"
+    ]
+  },
+  {
+    "word": "listener",
+    "phonetic": "/ˈlɪsənər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "监听器",
+      "监听者"
+    ],
+    "example": "Add an event listener to handle user input.",
+    "exampleTranslation": "添加事件监听器来处理用户输入。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "listen(听) + er → 听的程序 → 监听器",
+    "synonyms": [
+      "observer",
+      "handler",
+      "watcher"
+    ]
+  },
+  {
+    "word": "handler",
+    "phonetic": "/ˈhændlər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "处理程序",
+      "处理器"
+    ],
+    "example": "The error handler logs all exceptions.",
+    "exampleTranslation": "错误处理程序记录所有异常。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "handle(处理) + er → 处理的东西 → 处理程序",
+    "synonyms": [
+      "processor",
+      "manager",
+      "controller"
+    ]
+  },
+  {
+    "word": "controller",
+    "phonetic": "/kənˈtroʊlər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "控制器",
+      "控制装置"
+    ],
+    "example": "The controller manages the data flow between views.",
+    "exampleTranslation": "控制器管理视图之间的数据流。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "control(控制) + er → 控制的东西 → 控制器",
+    "synonyms": [
+      "manager",
+      "handler",
+      "director"
+    ]
+  },
+  {
+    "word": "model",
+    "phonetic": "/ˈmɑːdl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "模型",
+      "模式"
+    ],
+    "example": "The model represents the data structure of the app.",
+    "exampleTranslation": "模型表示应用的数据结构。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "mod(模式) + el → 模式的体现 → 模型",
+    "synonyms": [
+      "structure",
+      "representation",
+      "schema"
+    ]
+  },
+  {
+    "word": "view",
+    "phonetic": "/vjuː/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "视图",
+      "看法"
+    ],
+    "example": "The view displays the data to the user.",
+    "exampleTranslation": "视图向用户显示数据。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "view(看) → 让人看到的东西 → 视图",
+    "synonyms": [
+      "display",
+      "screen",
+      "UI"
+    ]
+  },
+  {
+    "word": "component",
+    "phonetic": "/kəmˈpoʊnənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "组件",
+      "部件"
+    ],
+    "example": "We build the UI using reusable components.",
+    "exampleTranslation": "我们使用可复用的组件构建UI。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "com(共同) + pon(放置) + ent → 共同放置的部分 → 组件",
+    "synonyms": [
+      "part",
+      "element",
+      "widget"
+    ]
+  },
+  {
+    "word": "layout",
+    "phonetic": "/ˈleɪaʊt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "布局",
+      "排版"
+    ],
+    "example": "The layout adjusts automatically for different screen sizes.",
+    "exampleTranslation": "布局会自动适应不同屏幕尺寸。",
+    "category": "development",
+    "difficulty": 1,
+    "memoryTips": "lay(放置) + out(外面) → 放在外面的排列 → 布局",
+    "synonyms": [
+      "design",
+      "arrangement",
+      "structure"
+    ]
+  },
+  {
+    "word": "responsive",
+    "phonetic": "/rɪˈspɑːnsɪv/",
+    "partOfSpeech": "形容词",
+    "meanings": [
+      "响应式的",
+      "反应的"
+    ],
+    "example": "The website has a responsive design.",
+    "exampleTranslation": "该网站采用了响应式设计。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "response(响应) + ive → 能响应的 → 响应式的",
+    "synonyms": [
+      "adaptive",
+      "flexible",
+      "dynamic"
+    ]
+  },
+  {
+    "word": "animation",
+    "phonetic": "/ˌænɪˈmeɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "动画",
+      "活力"
+    ],
+    "example": "The app uses smooth animations for transitions.",
+    "exampleTranslation": "应用使用流畅的过渡动画。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "anima(生命) + tion → 赋予生命 → 动画",
+    "synonyms": [
+      "motion",
+      "effect",
+      "transition"
+    ]
+  },
+  {
+    "word": "transition",
+    "phonetic": "/trænˈzɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "过渡",
+      "转变"
+    ],
+    "example": "The transition between screens is smooth.",
+    "exampleTranslation": "屏幕之间的过渡很流畅。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "trans(跨越) + ition → 跨越的过程 → 过渡",
+    "synonyms": [
+      "change",
+      "shift",
+      "movement"
+    ]
+  },
+  {
+    "word": "navigation",
+    "phonetic": "/ˌnævɪˈɡeɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "导航",
+      "航行"
+    ],
+    "example": "The app has a simple bottom navigation.",
+    "exampleTranslation": "该应用有简单的底部导航。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "navig(船) + ation → 行船的方向 → 导航",
+    "synonyms": [
+      "menu",
+      "routing",
+      "path"
+    ]
+  },
+  {
+    "word": "stack",
+    "phonetic": "/stæk/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "栈",
+      "堆栈"
+    ],
+    "example": "The call stack keeps track of function calls.",
+    "exampleTranslation": "调用栈跟踪函数调用。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "stack(堆) → 堆叠的数据结构 → 栈",
+    "synonyms": [
+      "pile",
+      "queue",
+      "heap"
+    ]
+  },
+  {
+    "word": "queue",
+    "phonetic": "/kjuː/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "队列",
+      "排队"
+    ],
+    "example": "Messages are processed in a queue.",
+    "exampleTranslation": "消息在队列中处理。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "queue(谐音\\\"Q\\\") → 排成Q字形的队伍 → 队列",
+    "synonyms": [
+      "line",
+      "buffer",
+      "sequence"
+    ]
+  },
+  {
+    "word": "tree",
+    "phonetic": "/triː/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "树",
+      "树形结构"
+    ],
+    "example": "The DOM represents the document as a tree structure.",
+    "exampleTranslation": "DOM将文档表示为树形结构。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "tree(树) → 像树一样的分支结构 → 树形结构",
+    "synonyms": [
+      "hierarchy",
+      "graph",
+      "structure"
+    ]
+  },
+  {
+    "word": "node",
+    "phonetic": "/noʊd/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "节点",
+      "结点"
+    ],
+    "example": "Each element in the tree is called a node.",
+    "exampleTranslation": "树中的每个元素称为节点。",
+    "category": "development",
+    "difficulty": 2,
+    "memoryTips": "nod(打结) + e → 打结的地方 → 节点",
+    "synonyms": [
+      "point",
+      "vertex",
+      "element"
+    ]
+  },
+  {
+    "word": "subjunctive",
+    "phonetic": "/səbˈdʒʌŋktɪv/",
+    "partOfSpeech": "形容词",
+    "meanings": [
+      "虚拟语气的",
+      "假设的"
+    ],
+    "example": "The subjunctive mood is used to express wishes or hypothetical situations.",
+    "exampleTranslation": "虚拟语气用于表达愿望或假设情况。",
+    "category": "grammar",
+    "difficulty": 4,
+    "memoryTips": "sub(下) + junct(连接) + ive → 下面连接的 → 虚拟的",
+    "synonyms": [
+      "hypothetical",
+      "conditional",
+      "imaginary"
+    ]
+  },
+  {
+    "word": "conjunction",
+    "phonetic": "/kənˈdʒʌŋkʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "连词",
+      "连接词"
+    ],
+    "example": "Common conjunctions include 'and', 'but', and 'or'.",
+    "exampleTranslation": "常见的连词包括'and'、'but'和'or'。",
+    "category": "grammar",
+    "difficulty": 2,
+    "memoryTips": "con(共同) + junct(连接) + ion → 共同连接 → 连词",
+    "synonyms": [
+      "connector",
+      "linking word",
+      "joiner"
+    ]
+  },
+  {
+    "word": "predicate",
+    "phonetic": "/ˈpredɪkeɪt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "谓语",
+      "述语"
+    ],
+    "example": "In the sentence 'She runs', 'runs' is the predicate.",
+    "exampleTranslation": "在句子'She runs'中，'runs'是谓语。",
+    "category": "grammar",
+    "difficulty": 3,
+    "memoryTips": "pre(前) + dic(说) + ate → 前面说的内容 → 谓语",
+    "synonyms": [
+      "verb phrase",
+      "statement",
+      "assertion"
+    ]
+  },
+  {
+    "word": "modifier",
+    "phonetic": "/ˈmɑːdɪfaɪər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "修饰语",
+      "定语"
+    ],
+    "example": "An adjective is a common type of modifier in English.",
+    "exampleTranslation": "形容词是英语中常见的修饰语类型。",
+    "category": "grammar",
+    "difficulty": 2,
+    "memoryTips": "modi(模式) + fier(使) → 使成某种模式 → 修饰",
+    "synonyms": [
+      "descriptor",
+      "qualifier",
+      "adjective"
+    ]
+  },
+  {
+    "word": "antecedent",
+    "phonetic": "/ˈæntɪsiːdənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "先行词",
+      "前兆"
+    ],
+    "example": "In the sentence 'The book that I read', 'book' is the antecedent of 'that'.",
+    "exampleTranslation": "在句子'The book that I read'中，'book'是'that'的先行词。",
+    "category": "grammar",
+    "difficulty": 4,
+    "memoryTips": "ante(前) + ced(走) + ent → 走在前面的 → 先行词",
+    "synonyms": [
+      "preceding noun",
+      "reference",
+      "precursor"
+    ]
+  },
+  {
+    "word": "participle",
+    "phonetic": "/pɑːrˈtɪsɪpəl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "分词"
+    ],
+    "example": "The present participle of 'run' is 'running'.",
+    "exampleTranslation": "'run'的现在分词是'running'。",
+    "category": "grammar",
+    "difficulty": 3,
+    "memoryTips": "part(部分) + icip(拿) + le → 部分拿来用 → 分词",
+    "synonyms": [
+      "verbal",
+      "gerund",
+      "infinitive"
+    ]
+  },
+  {
+    "word": "infinitive",
+    "phonetic": "/ɪnˈfɪnətɪv/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "不定式"
+    ],
+    "example": "The infinitive form of a verb uses 'to' + base form.",
+    "exampleTranslation": "动词的不定式形式使用'to' + 基本形式。",
+    "category": "grammar",
+    "difficulty": 2,
+    "memoryTips": "in(不) + fin(限制) + itive → 不受限制的 → 不定式",
+    "synonyms": [
+      "base form",
+      "to-form",
+      "verbal"
+    ]
+  },
+  {
+    "word": "noun",
+    "phonetic": "/naʊn/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "名词"
+    ],
+    "example": "A noun is a word that names a person, place, or thing.",
+    "exampleTranslation": "名词是命名人、地点或事物的词。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "nounc(宣告) → 宣告名称的词 → 名词",
+    "synonyms": [
+      "name",
+      "substantive",
+      "pronoun"
+    ]
+  },
+  {
+    "word": "verb",
+    "phonetic": "/vɜːrb/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "动词"
+    ],
+    "example": "A verb expresses an action or state of being.",
+    "exampleTranslation": "动词表达动作或状态。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "verb(词) → 词的核心 → 动词",
+    "synonyms": [
+      "action word",
+      "doing word",
+      "state"
+    ]
+  },
+  {
+    "word": "adjective",
+    "phonetic": "/ˈædʒɪktɪv/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "形容词"
+    ],
+    "example": "An adjective describes or modifies a noun.",
+    "exampleTranslation": "形容词描述或修饰名词。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "ad(朝向) + ject(扔) + ive → 扔到名词上的 → 形容词",
+    "synonyms": [
+      "descriptive",
+      "modifier",
+      "qualifier"
+    ]
+  },
+  {
+    "word": "adverb",
+    "phonetic": "/ˈædvɜːrb/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "副词"
+    ],
+    "example": "An adverb modifies a verb, adjective, or another adverb.",
+    "exampleTranslation": "副词修饰动词、形容词或其他副词。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "ad(朝向) + verb(动词) → 朝向动词的 → 副词",
+    "synonyms": [
+      "modifier",
+      "qualifier",
+      "intensifier"
+    ]
+  },
+  {
+    "word": "pronoun",
+    "phonetic": "/ˈproʊnaʊn/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "代词"
+    ],
+    "example": "A pronoun replaces a noun to avoid repetition.",
+    "exampleTranslation": "代词替代名词以避免重复。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "pro(代替) + noun(名词) → 代替名词的 → 代词",
+    "synonyms": [
+      "replacement",
+      "substitute",
+      "reference"
+    ]
+  },
+  {
+    "word": "preposition",
+    "phonetic": "/ˌprepəˈzɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "介词",
+      "前置词"
+    ],
+    "example": "A preposition shows the relationship between nouns.",
+    "exampleTranslation": "介词显示名词之间的关系。",
+    "category": "grammar",
+    "difficulty": 2,
+    "memoryTips": "pre(前) + posit(放置) + ion → 放在前面的 → 前置词",
+    "synonyms": [
+      "relator",
+      "linker",
+      "connector"
+    ]
+  },
+  {
+    "word": "tense",
+    "phonetic": "/tens/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "时态"
+    ],
+    "example": "English has three main tenses: past, present, and future.",
+    "exampleTranslation": "英语有三种主要时态：过去、现在和将来。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "tens(拉伸) + e → 拉伸时间 → 时态",
+    "synonyms": [
+      "time",
+      "form",
+      "aspect"
+    ]
+  },
+  {
+    "word": "past",
+    "phonetic": "/pæst/",
+    "partOfSpeech": "名词/形容词",
+    "meanings": [
+      "过去",
+      "过去的"
+    ],
+    "example": "The past tense describes actions that have already happened.",
+    "exampleTranslation": "过去时描述已经发生的动作。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "past(经过) → 已经经过的时间 → 过去",
+    "synonyms": [
+      "yesterday",
+      "former",
+      "previous"
+    ]
+  },
+  {
+    "word": "present",
+    "phonetic": "/ˈprezənt/",
+    "partOfSpeech": "名词/形容词",
+    "meanings": [
+      "现在",
+      "当前的"
+    ],
+    "example": "The present tense describes current actions.",
+    "exampleTranslation": "现在时描述当前的动作。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "pre(前) + sent(感觉) → 在眼前感觉到的 → 现在",
+    "synonyms": [
+      "now",
+      "current",
+      "today"
+    ]
+  },
+  {
+    "word": "future",
+    "phonetic": "/ˈfjuːtʃər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "将来",
+      "未来"
+    ],
+    "example": "The future tense describes actions that will happen.",
+    "exampleTranslation": "将来时描述将要发生的动作。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "futur(即将) + e → 即将到来的 → 将来",
+    "synonyms": [
+      "tomorrow",
+      "ahead",
+      "coming"
+    ]
+  },
+  {
+    "word": "plural",
+    "phonetic": "/ˈplʊrəl/",
+    "partOfSpeech": "名词/形容词",
+    "meanings": [
+      "复数",
+      "复数的"
+    ],
+    "example": "The plural form of 'cat' is 'cats'.",
+    "exampleTranslation": "'cat'的复数形式是'cats'。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "plur(多) + al → 多的 → 复数",
+    "synonyms": [
+      "multiple",
+      "many",
+      "several"
+    ]
+  },
+  {
+    "word": "singular",
+    "phonetic": "/ˈsɪŋɡjələr/",
+    "partOfSpeech": "名词/形容词",
+    "meanings": [
+      "单数",
+      "单一的"
+    ],
+    "example": "The singular form refers to one person or thing.",
+    "exampleTranslation": "单数形式指一个人或事物。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "sing(单一) + ular → 单一的 → 单数",
+    "synonyms": [
+      "one",
+      "individual",
+      "sole"
+    ]
+  },
+  {
+    "word": "clause",
+    "phonetic": "/klɔːz/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "从句",
+      "条款"
+    ],
+    "example": "An independent clause can stand alone as a sentence.",
+    "exampleTranslation": "独立从句可以单独成句。",
+    "category": "grammar",
+    "difficulty": 2,
+    "memoryTips": "clos(关闭) + e → 封闭的一组词 → 从句",
+    "synonyms": [
+      "phrase",
+      "sentence",
+      "provision"
+    ]
+  },
+  {
+    "word": "phrase",
+    "phonetic": "/freɪz/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "短语",
+      "词组"
+    ],
+    "example": "A phrase is a group of words without a subject and verb.",
+    "exampleTranslation": "短语是没有主语和动词的一组词。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "phras(说话) + e → 说出来的词组 → 短语",
+    "synonyms": [
+      "expression",
+      "word group",
+      "idiom"
+    ]
+  },
+  {
+    "word": "sentence",
+    "phonetic": "/ˈsentəns/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "句子",
+      "判决"
+    ],
+    "example": "A complete sentence has a subject and a predicate.",
+    "exampleTranslation": "完整的句子有主语和谓语。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "sens(感觉) + ence → 表达完整感觉 → 句子",
+    "synonyms": [
+      "statement",
+      "declaration",
+      "utterance"
+    ]
+  },
+  {
+    "word": "subject",
+    "phonetic": "/ˈsʌbdʒekt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "主语",
+      "主题"
+    ],
+    "example": "The subject performs the action in a sentence.",
+    "exampleTranslation": "主语在句子中执行动作。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "sub(下面) + ject(扔) → 放在下面的基础 → 主语",
+    "synonyms": [
+      "topic",
+      "theme",
+      "agent"
+    ]
+  },
+  {
+    "word": "object",
+    "phonetic": "/ˈɑːbdʒekt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "宾语",
+      "物体"
+    ],
+    "example": "The object receives the action of the verb.",
+    "exampleTranslation": "宾语接受动词的动作。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "ob(朝向) + ject(投射) → 被投向的东西 → 宾语",
+    "synonyms": [
+      "target",
+      "recipient",
+      "thing"
+    ]
+  },
+  {
+    "word": "article",
+    "phonetic": "/ˈɑːrtɪkl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "冠词",
+      "文章"
+    ],
+    "example": "The articles in English are 'a', 'an', and 'the'.",
+    "exampleTranslation": "英语中的冠词是'a'、'an'和'the'。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "artic(关节) + le → 连接词和名词的关节 → 冠词",
+    "synonyms": [
+      "determiner",
+      "specifier",
+      "the"
+    ]
+  },
+  {
+    "word": "imperative",
+    "phonetic": "/ɪmˈperətɪv/",
+    "partOfSpeech": "形容词/名词",
+    "meanings": [
+      "祈使的",
+      "命令"
+    ],
+    "example": "The imperative mood is used to give commands.",
+    "exampleTranslation": "祈使语气用于发出命令。",
+    "category": "grammar",
+    "difficulty": 3,
+    "memoryTips": "im(进入) + perat(命令) + ive → 发出命令的 → 祈使的",
+    "synonyms": [
+      "command",
+      "order",
+      "directive"
+    ]
+  },
+  {
+    "word": "conditional",
+    "phonetic": "/kənˈdɪʃənəl/",
+    "partOfSpeech": "形容词",
+    "meanings": [
+      "条件的",
+      "有条件的"
+    ],
+    "example": "A conditional sentence expresses a possible situation.",
+    "exampleTranslation": "条件句表达可能的情况。",
+    "category": "grammar",
+    "difficulty": 3,
+    "memoryTips": "con(共同) + ditio(条件) + al → 有条件限制的 → 条件的",
+    "synonyms": [
+      "dependent",
+      "contingent",
+      "provisional"
+    ]
+  },
+  {
+    "word": "passive",
+    "phonetic": "/ˈpæsɪv/",
+    "partOfSpeech": "形容词",
+    "meanings": [
+      "被动的",
+      "消极的"
+    ],
+    "example": "The passive voice emphasizes the action rather than the doer.",
+    "exampleTranslation": "被动语态强调动作而非执行者。",
+    "category": "grammar",
+    "difficulty": 2,
+    "memoryTips": "pass(忍受) + ive → 忍受动作的 → 被动的",
+    "synonyms": [
+      "inactive",
+      "receptive",
+      "submissive"
+    ]
+  },
+  {
+    "word": "active",
+    "phonetic": "/ˈæktɪv/",
+    "partOfSpeech": "形容词",
+    "meanings": [
+      "主动的",
+      "积极的"
+    ],
+    "example": "The active voice emphasizes the doer of the action.",
+    "exampleTranslation": "主动语态强调动作执行者。",
+    "category": "grammar",
+    "difficulty": 1,
+    "memoryTips": "act(行动) + ive → 采取行动 → 主动的",
+    "synonyms": [
+      "dynamic",
+      "energetic",
+      "engaged"
+    ]
+  },
+  {
+    "word": "comparative",
+    "phonetic": "/kəmˈpærətɪv/",
+    "partOfSpeech": "形容词/名词",
+    "meanings": [
+      "比较级",
+      "比较的"
+    ],
+    "example": "The comparative form is used to compare two things.",
+    "exampleTranslation": "比较级用于比较两个事物。",
+    "category": "grammar",
+    "difficulty": 2,
+    "memoryTips": "com(共同) + par(平等) + ative → 一起比较平等 → 比较级",
+    "synonyms": [
+      "relative",
+      "comparing",
+      "contrasting"
+    ]
+  },
+  {
+    "word": "superlative",
+    "phonetic": "/ˈsuːpərlətɪv/",
+    "partOfSpeech": "形容词/名词",
+    "meanings": [
+      "最高级",
+      "最高的"
+    ],
+    "example": "The superlative form compares three or more things.",
+    "exampleTranslation": "最高级比较三个或更多事物。",
+    "category": "grammar",
+    "difficulty": 2,
+    "memoryTips": "super(超过) + lat(带来) + ive → 超过所有 → 最高级",
+    "synonyms": [
+      "utmost",
+      "extreme",
+      "maximum"
+    ]
+  },
+  {
+    "word": "gerund",
+    "phonetic": "/ˈdʒerʌnd/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "动名词"
+    ],
+    "example": "A gerund is the -ing form of a verb used as a noun.",
+    "exampleTranslation": "动名词是动词的-ing形式，用作名词。",
+    "category": "grammar",
+    "difficulty": 3,
+    "memoryTips": "ger(携带) + und → 携带动词性质的名词 → 动名词",
+    "synonyms": [
+      "verbal noun",
+      "-ing form",
+      "participle"
+    ]
+  },
+  {
+    "word": "interjection",
+    "phonetic": "/ˌɪntərˈdʒekʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "感叹词"
+    ],
+    "example": "'Wow' and 'oh' are common interjections.",
+    "exampleTranslation": "'Wow'和'oh'是常见的感叹词。",
+    "category": "grammar",
+    "difficulty": 3,
+    "memoryTips": "inter(之间) + ject(扔) + ion → 扔进去打断的词 → 感叹词",
+    "synonyms": [
+      "exclamation",
+      "expression",
+      "outcry"
+    ]
+  },
+  {
+    "word": "conjugation",
+    "phonetic": "/ˌkɑːndʒuˈɡeɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "动词变位",
+      "结合"
+    ],
+    "example": "English conjugation changes verbs according to tense.",
+    "exampleTranslation": "英语动词变位根据时态改变动词。",
+    "category": "grammar",
+    "difficulty": 4,
+    "memoryTips": "con(共同) + jug(连接) + ation → 共同连接变化 → 变位",
+    "synonyms": [
+      "inflection",
+      "declension",
+      "form"
+    ]
+  },
+  {
+    "word": "inflection",
+    "phonetic": "/ɪnˈflekʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "词形变化",
+      "屈折"
+    ],
+    "example": "Plural -s is an inflection added to nouns.",
+    "exampleTranslation": "复数-s是加在名词上的词形变化。",
+    "category": "grammar",
+    "difficulty": 4,
+    "memoryTips": "in(进入) + flect(弯曲) + ion → 弯曲变化 → 词形变化",
+    "synonyms": [
+      "modification",
+      "variation",
+      "alteration"
+    ]
+  },
+  {
+    "word": "syntax",
+    "phonetic": "/ˈsɪntæks/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "句法",
+      "语法结构"
+    ],
+    "example": "English syntax follows a subject-verb-object order.",
+    "exampleTranslation": "英语句法遵循主谓宾顺序。",
+    "category": "grammar",
+    "difficulty": 3,
+    "memoryTips": "syn(共同) + tax(排列) → 共同排列的规则 → 句法",
+    "synonyms": [
+      "grammar",
+      "structure",
+      "order"
+    ]
+  },
+  {
+    "word": "semantics",
+    "phonetic": "/sɪˈmæntɪks/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "语义学",
+      "含义"
+    ],
+    "example": "Semantics deals with the meaning of words and sentences.",
+    "exampleTranslation": "语义学研究词和句子的含义。",
+    "category": "grammar",
+    "difficulty": 4,
+    "memoryTips": "seman(意义) + tics → 意义的学问 → 语义学",
+    "synonyms": [
+      "meaning",
+      "interpretation",
+      "definition"
+    ]
+  },
+  {
+    "word": "relative",
+    "phonetic": "/ˈrelətɪv/",
+    "partOfSpeech": "形容词/名词",
+    "meanings": [
+      "关系的",
+      "相对的",
+      "关系词"
+    ],
+    "example": "A relative pronoun connects a clause to a noun.",
+    "exampleTranslation": "关系代词将从句与名词连接起来。",
+    "category": "grammar",
+    "difficulty": 3,
+    "memoryTips": "re(再) + lat(带来) + ive → 再次带来关系的 → 关系词",
+    "synonyms": [
+      "related",
+      "connected",
+      "comparative"
+    ]
+  },
+  {
+    "word": "auxiliary",
+    "phonetic": "/ɔːɡˈzɪliəri/",
+    "partOfSpeech": "形容词",
+    "meanings": [
+      "助动词",
+      "辅助的"
+    ],
+    "example": "'Do', 'have', and 'be' are auxiliary verbs.",
+    "exampleTranslation": "'do'、'have'和'be'是助动词。",
+    "category": "grammar",
+    "difficulty": 3,
+    "memoryTips": "aux(增加) + iliary → 增加的辅助 → 助动词",
+    "synonyms": [
+      "helper",
+      "supporting",
+      "assisting"
+    ]
+  },
+  {
+    "word": "greeting",
+    "phonetic": "/ˈɡriːtɪŋ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "问候",
+      "打招呼"
+    ],
+    "example": "A simple greeting can make someone's day better.",
+    "exampleTranslation": "简单的问候能让某人的一天更美好。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "greet(问候) + ing → 问候的行为 → 问候",
+    "synonyms": [
+      "hello",
+      "salutation",
+      "welcome"
+    ]
+  },
+  {
+    "word": "farewell",
+    "phonetic": "/ˌferˈwel/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "告别",
+      "再见"
+    ],
+    "example": "We said our farewells at the airport.",
+    "exampleTranslation": "我们在机场告别。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "fare(行进) + well(好) → 好好行进 → 一路顺风 → 告别",
+    "synonyms": [
+      "goodbye",
+      "departure",
+      "leave-taking"
+    ]
+  },
+  {
+    "word": "introduce",
+    "phonetic": "/ˌɪntrəˈduːs/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "介绍",
+      "引进"
+    ],
+    "example": "Let me introduce myself. My name is Tom.",
+    "exampleTranslation": "让我自我介绍一下。我叫汤姆。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "in(进入) + troduct(引导) → 引导进入 → 介绍",
+    "synonyms": [
+      "present",
+      "announce",
+      "bring in"
+    ]
+  },
+  {
+    "word": "appointment",
+    "phonetic": "/əˈpɔɪntmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "约会",
+      "预约"
+    ],
+    "example": "I have a doctor's appointment at 3 PM.",
+    "exampleTranslation": "我下午3点有医生的预约。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "ap(朝向) + point(点) + ment → 约定好的时间点 → 预约",
+    "synonyms": [
+      "meeting",
+      "booking",
+      "reservation"
+    ]
+  },
+  {
+    "word": "restaurant",
+    "phonetic": "/ˈrestərɑːnt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "餐厅",
+      "饭店"
+    ],
+    "example": "We had dinner at a nice restaurant.",
+    "exampleTranslation": "我们在一家不错的餐厅吃了晚饭。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "rest(休息) + aur(空气) + ant → 休息吃饭的地方 → 餐厅",
+    "synonyms": [
+      "cafe",
+      "bistro",
+      "diner"
+    ]
+  },
+  {
+    "word": "reservation",
+    "phonetic": "/ˌrezərˈveɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "预订",
+      "保留"
+    ],
+    "example": "I'd like to make a reservation for two.",
+    "exampleTranslation": "我想预订两人的位置。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "re(再) + serv(保存) + ation → 再次保存 → 预订",
+    "synonyms": [
+      "booking",
+      "arrangement",
+      "holding"
+    ]
+  },
+  {
+    "word": "menu",
+    "phonetic": "/ˈmenjuː/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "菜单"
+    ],
+    "example": "Can I see the menu, please?",
+    "exampleTranslation": "请问我能看看菜单吗？",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "menu(谐音\\\"美纽\\\") → 美好的联系 → 菜单",
+    "synonyms": [
+      "list",
+      "bill of fare",
+      "card"
+    ]
+  },
+  {
+    "word": "order",
+    "phonetic": "/ˈɔːrdər/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "订单",
+      "点餐",
+      "顺序"
+    ],
+    "example": "I'd like to order a cup of coffee.",
+    "exampleTranslation": "我想点一杯咖啡。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "ord(顺序) + er → 按顺序来 → 点餐/订单",
+    "synonyms": [
+      "request",
+      "command",
+      "sequence"
+    ]
+  },
+  {
+    "word": "bill",
+    "phonetic": "/bɪl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "账单",
+      "钞票"
+    ],
+    "example": "Could I have the bill, please?",
+    "exampleTranslation": "请问能给我账单吗？",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "bill(票据) → 结算的票据 → 账单",
+    "synonyms": [
+      "check",
+      "invoice",
+      "statement"
+    ]
+  },
+  {
+    "word": "tip",
+    "phonetic": "/tɪp/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "小费",
+      "尖端"
+    ],
+    "example": "We usually leave a 15% tip at restaurants.",
+    "exampleTranslation": "我们通常在餐厅留15%的小费。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "tip(谐音\\\"提普\\\") → 额外提出来给的钱 → 小费",
+    "synonyms": [
+      "gratuity",
+      "bonus",
+      "reward"
+    ]
+  },
+  {
+    "word": "weather",
+    "phonetic": "/ˈweðər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "天气",
+      "气象"
+    ],
+    "example": "The weather is beautiful today.",
+    "exampleTranslation": "今天天气很好。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "weath(存在) + er → 存在的状态 → 天气",
+    "synonyms": [
+      "climate",
+      "condition",
+      "forecast"
+    ]
+  },
+  {
+    "word": "temperature",
+    "phonetic": "/ˈtemprətʃər/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "温度",
+      "气温"
+    ],
+    "example": "The temperature dropped below zero last night.",
+    "exampleTranslation": "昨晚气温降到零度以下。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "temper(温度) + ature → 温度的状态 → 气温",
+    "synonyms": [
+      "heat",
+      "degree",
+      "warmth"
+    ]
+  },
+  {
+    "word": "rainbow",
+    "phonetic": "/ˈreɪnboʊ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "彩虹"
+    ],
+    "example": "We saw a beautiful rainbow after the storm.",
+    "exampleTranslation": "暴风雨后我们看到了美丽的彩虹。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "rain(雨) + bow(弓) → 雨后的弓形 → 彩虹",
+    "synonyms": [
+      "spectrum",
+      "arc",
+      "prism"
+    ]
+  },
+  {
+    "word": "journey",
+    "phonetic": "/ˈdʒɜːrni/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "旅行",
+      "旅程"
+    ],
+    "example": "The journey from Beijing to Shanghai takes about 5 hours by train.",
+    "exampleTranslation": "从北京到上海的火车旅程大约需要5小时。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "jour(天) + ney → 一天的行程 → 旅行",
+    "synonyms": [
+      "trip",
+      "travel",
+      "voyage"
+    ]
+  },
+  {
+    "word": "destination",
+    "phonetic": "/ˌdestɪˈneɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "目的地",
+      "终点"
+    ],
+    "example": "We finally reached our destination after a long drive.",
+    "exampleTranslation": "长途驾驶后我们终于到达了目的地。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "destin(命运) + ation → 注定的终点 → 目的地",
+    "synonyms": [
+      "end",
+      "goal",
+      "target"
+    ]
+  },
+  {
+    "word": "ticket",
+    "phonetic": "/ˈtɪkɪt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "票",
+      "入场券"
+    ],
+    "example": "I bought two tickets for the concert.",
+    "exampleTranslation": "我买了两张音乐会门票。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "tick(标记) + et → 做标记的纸 → 票",
+    "synonyms": [
+      "pass",
+      "admission",
+      "voucher"
+    ]
+  },
+  {
+    "word": "luggage",
+    "phonetic": "/ˈlʌɡɪdʒ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "行李"
+    ],
+    "example": "Please collect your luggage at the baggage claim.",
+    "exampleTranslation": "请在行李提取处领取行李。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "lugg(拖拉) + age → 拖拉着的东西 → 行李",
+    "synonyms": [
+      "baggage",
+      "suitcase",
+      "bags"
+    ]
+  },
+  {
+    "word": "passport",
+    "phonetic": "/ˈpæspɔːrt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "护照"
+    ],
+    "example": "Make sure your passport is valid for at least 6 months.",
+    "exampleTranslation": "确保您的护照有效期至少还有6个月。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "pass(通过) + port(港口) → 通过港口的通行证 → 护照",
+    "synonyms": [
+      "travel document",
+      "ID",
+      "visa"
+    ]
+  },
+  {
+    "word": "emergency",
+    "phonetic": "/ɪˈmɜːrdʒənsi/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "紧急情况",
+      "急诊"
+    ],
+    "example": "In case of emergency, call 911.",
+    "exampleTranslation": "如有紧急情况，请拨打911。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "e(出) + merg(沉浸) + ency → 突然冒出来的 → 紧急情况",
+    "synonyms": [
+      "crisis",
+      "urgency",
+      "disaster"
+    ]
+  },
+  {
+    "word": "hospital",
+    "phonetic": "/ˈhɑːspɪtl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "医院"
+    ],
+    "example": "She was taken to the hospital after the accident.",
+    "exampleTranslation": "事故发生后她被送往医院。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "hospit(客人) + al → 接待客人(病人)的地方 → 医院",
+    "synonyms": [
+      "clinic",
+      "medical center",
+      "infirmary"
+    ]
+  },
+  {
+    "word": "pharmacy",
+    "phonetic": "/ˈfɑːrməsi/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "药店",
+      "药房"
+    ],
+    "example": "I need to stop by the pharmacy to pick up my prescription.",
+    "exampleTranslation": "我需要顺路去药店取处方药。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "pharma(药) + cy → 药的地方 → 药店",
+    "synonyms": [
+      "drugstore",
+      "chemist",
+      "apothecary"
+    ]
+  },
+  {
+    "word": "prescription",
+    "phonetic": "/prɪˈskrɪpʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "处方",
+      "药方"
+    ],
+    "example": "You need a prescription to buy this medicine.",
+    "exampleTranslation": "购买这种药需要处方。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "pre(前) + script(写) + ion → 提前写好的 → 处方",
+    "synonyms": [
+      "order",
+      "recipe",
+      "formula"
+    ]
+  },
+  {
+    "word": "appointment",
+    "phonetic": "/əˈpɔɪntmənt/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "预约",
+      "任命"
+    ],
+    "example": "I have a dental appointment tomorrow.",
+    "exampleTranslation": "我明天有牙科预约。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "ap(朝向) + point(指定) + ment → 指定好的时间 → 预约",
+    "synonyms": [
+      "booking",
+      "schedule",
+      "arrangement"
+    ]
+  },
+  {
+    "word": "neighborhood",
+    "phonetic": "/ˈneɪbərhʊd/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "街区",
+      "附近"
+    ],
+    "example": "We live in a quiet neighborhood.",
+    "exampleTranslation": "我们住在一个安静的街区。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "neighbor(邻居) + hood(状态) → 邻居们的区域 → 街区",
+    "synonyms": [
+      "area",
+      "district",
+      "community"
+    ]
+  },
+  {
+    "word": "grocery",
+    "phonetic": "/ˈɡroʊsəri/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "杂货",
+      "食品杂货"
+    ],
+    "example": "I need to go to the grocery store.",
+    "exampleTranslation": "我需要去杂货店。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "grocer(杂货商) + y → 杂货商卖的 → 杂货",
+    "synonyms": [
+      "supermarket",
+      "food",
+      "provisions"
+    ]
+  },
+  {
+    "word": "celebrate",
+    "phonetic": "/ˈselɪbreɪt/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "庆祝",
+      "欢庆"
+    ],
+    "example": "We celebrated her birthday with a big party.",
+    "exampleTranslation": "我们办了个大派对庆祝她的生日。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "celebr(名声) + ate → 有声望的 → 庆祝",
+    "synonyms": [
+      "commemorate",
+      "honor",
+      "observe"
+    ]
+  },
+  {
+    "word": "invitation",
+    "phonetic": "/ˌɪnvɪˈteɪʃən/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "邀请",
+      "请柬"
+    ],
+    "example": "Thank you for the invitation to your wedding.",
+    "exampleTranslation": "谢谢你邀请我参加你的婚礼。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "in(进入) + vit(召唤) + ation → 召唤进来 → 邀请",
+    "synonyms": [
+      "request",
+      "summons",
+      "calling"
+    ]
+  },
+  {
+    "word": "gift",
+    "phonetic": "/ɡɪft/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "礼物",
+      "天赋"
+    ],
+    "example": "She received many gifts on her birthday.",
+    "exampleTranslation": "她生日那天收到了许多礼物。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "gift(给予) → 给出去的东西 → 礼物",
+    "synonyms": [
+      "present",
+      "offering",
+      "donation"
+    ]
+  },
+  {
+    "word": "surprise",
+    "phonetic": "/sərˈpraɪz/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "惊喜",
+      "惊讶"
+    ],
+    "example": "The party was a complete surprise!",
+    "exampleTranslation": "这个派对完全是个惊喜！",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "sur(超过) + pris(抓住) + e → 超出预期抓住 → 惊喜",
+    "synonyms": [
+      "shock",
+      "wonder",
+      "amazement"
+    ]
+  },
+  {
+    "word": "hobby",
+    "phonetic": "/ˈhɑːbi/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "爱好",
+      "嗜好"
+    ],
+    "example": "Reading is one of my favorite hobbies.",
+    "exampleTranslation": "阅读是我最喜欢的爱好之一。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "hobby(谐音\\\"好比\\\") → 好比乐趣 → 爱好",
+    "synonyms": [
+      "pastime",
+      "interest",
+      "activity"
+    ]
+  },
+  {
+    "word": "exercise",
+    "phonetic": "/ˈeksərsaɪz/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "锻炼",
+      "练习"
+    ],
+    "example": "Regular exercise is good for your health.",
+    "exampleTranslation": "定期锻炼对健康有益。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "ex(出) + ercise(约束) → 约束释放出来 → 锻炼",
+    "synonyms": [
+      "workout",
+      "training",
+      "practice"
+    ]
+  },
+  {
+    "word": "relax",
+    "phonetic": "/rɪˈlæks/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "放松",
+      "休息"
+    ],
+    "example": "I like to relax with a cup of tea after work.",
+    "exampleTranslation": "我喜欢下班后喝杯茶放松。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "re(再) + lax(松弛) → 再次松弛 → 放松",
+    "synonyms": [
+      "rest",
+      "unwind",
+      "chill"
+    ]
+  },
+  {
+    "word": "schedule",
+    "phonetic": "/ˈskedʒuːl/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "日程",
+      "计划"
+    ],
+    "example": "What's your schedule for tomorrow?",
+    "exampleTranslation": "你明天的日程是什么？",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "sched(计划) + ule → 计划好的时间表 → 日程",
+    "synonyms": [
+      "timetable",
+      "plan",
+      "agenda"
+    ]
+  },
+  {
+    "word": "promise",
+    "phonetic": "/ˈprɑːmɪs/",
+    "partOfSpeech": "名词/动词",
+    "meanings": [
+      "承诺",
+      "答应"
+    ],
+    "example": "I promise to be home by 6 PM.",
+    "exampleTranslation": "我承诺下午6点前到家。",
+    "category": "daily",
+    "difficulty": 1,
+    "memoryTips": "pro(向前) + mise(发送) → 向前发出的承诺 → 承诺",
+    "synonyms": [
+      "vow",
+      "pledge",
+      "assurance"
+    ]
+  },
+  {
+    "word": "apologize",
+    "phonetic": "/əˈpɑːlədʒaɪz/",
+    "partOfSpeech": "动词",
+    "meanings": [
+      "道歉",
+      "认错"
+    ],
+    "example": "I want to apologize for being late.",
+    "exampleTranslation": "我想为迟到道歉。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "apo(离开) + log(说话) + ize → 说离开时的不好 → 道歉",
+    "synonyms": [
+      "say sorry",
+      "regret",
+      "excuse"
+    ]
+  },
+  {
+    "word": "grateful",
+    "phonetic": "/ˈɡreɪtfl/",
+    "partOfSpeech": "形容词",
+    "meanings": [
+      "感激的",
+      "感谢的"
+    ],
+    "example": "I'm grateful for all your help.",
+    "exampleTranslation": "我非常感谢你的帮助。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "grate(感谢) + ful(充满) → 充满感谢的 → 感激的",
+    "synonyms": [
+      "thankful",
+      "appreciative",
+      "obliged"
+    ]
+  },
+  {
+    "word": "courage",
+    "phonetic": "/ˈkɜːrɪdʒ/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "勇气",
+      "胆量"
+    ],
+    "example": "It takes courage to speak in public.",
+    "exampleTranslation": "在公共场合讲话需要勇气。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "cour(心) + age → 心的力量 → 勇气",
+    "synonyms": [
+      "bravery",
+      "boldness",
+      "fearlessness"
+    ]
+  },
+  {
+    "word": "patience",
+    "phonetic": "/ˈpeɪʃəns/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "耐心",
+      "忍耐"
+    ],
+    "example": "Teaching requires a lot of patience.",
+    "exampleTranslation": "教学需要很大的耐心。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "pati(忍受) + ence → 忍受的能力 → 耐心",
+    "synonyms": [
+      "tolerance",
+      "endurance",
+      "perseverance"
+    ]
+  },
+  {
+    "word": "confidence",
+    "phonetic": "/ˈkɑːnfɪdəns/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "信心",
+      "自信"
+    ],
+    "example": "She speaks with confidence.",
+    "exampleTranslation": "她说话充满自信。",
+    "category": "daily",
+    "difficulty": 2,
+    "memoryTips": "con(完全) + fid(信任) + ence → 完全信任自己 → 信心",
+    "synonyms": [
+      "assurance",
+      "self-belief",
+      "certainty"
+    ]
+  },
+  {
+    "word": "independence",
+    "phonetic": "/ˌɪndɪˈpendəns/",
+    "partOfSpeech": "名词",
+    "meanings": [
+      "独立",
+      "自主"
+    ],
+    "example": "Financial independence is important to her.",
+    "exampleTranslation": "经济独立对她很重要。",
+    "category": "daily",
+    "difficulty": 3,
+    "memoryTips": "in(不) + depend(依赖) + ence → 不依赖的状态 → 独立",
+    "synonyms": [
+      "freedom",
+      "self-reliance",
+      "autonomy"
+    ]
+  }
+]
